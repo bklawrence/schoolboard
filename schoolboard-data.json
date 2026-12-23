@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-22T13:20:13-06:00",
+  "updated": "2026-12-22T18:30:58-06:00",
   "mode": "live-collector",
   "sources": [
     {
@@ -46,10 +46,9 @@
     },
     {
       "id": "usd-feed-leal",
-      "status": "cached",
-      "count": 5,
-      "unit": "events",
-      "error": "RuntimeError: Leal Elementary homepage exposed no public ParentSquare post links"
+      "status": "live",
+      "count": 8,
+      "unit": "events"
     },
     {
       "id": "usd-feed-paine",
@@ -77,9 +76,10 @@
     },
     {
       "id": "usd-feed-ums",
-      "status": "live",
-      "count": 8,
-      "unit": "events"
+      "status": "cached",
+      "count": 5,
+      "unit": "events",
+      "error": "RuntimeError: Urbana Middle School homepage exposed no public ParentSquare post links"
     },
     {
       "id": "usd-feed-uhs",
@@ -289,7 +289,7 @@
       "status": "cached",
       "count": 4,
       "unit": "menu days",
-      "error": "WebDriverException: Message: unknown error: net::ERR_CONNECTION_RESET\n  (Session info: chrome=159.0.8154.58)\nStacktrace:\n#0 0x555cbe796eca <unknown>\n#1 0x555cbdf9c275 <unknown>\n#2 0x555cbdf97a12 <unknown>\n#3 0x555cbdf8c0d1 <unknown>\n#4 0x555cbdf8d533 <unknown>\n#5 0x555cbdf8c400 <unknown>\n#6 0x555cbdf8bf2f <unknown>\n#7 0x555cbdf8bc3e <unknown>\n#8 0x555cbdf8a1db <unknown>\n#9 0x555cbdf8a620 <unknown>\n#10 0x555cbdf9f2f1 <unknown>\n#11 0x555cbe01a2db <unknown>\n#12 0x555cbe01a233 <unknown>\n#13 0x555cbe019a49 <unknown>\n#14 0x555cbdfd5617 <unknown>\n#15 0x555cbdfd492f <unknown>\n#16 0x555cbdfd5401 <unknown>\n#17 0x555cbe75128c <unknown>\n#18 0x555cbe75940b <unknown>\n#19 0x555cbe7425e5 <unknown>\n#20 0x555cbe75a03e <unknown>\n#21 0x555cbe72a389 <unknown>\n#22 0x555cbe7815a8 <unknown>\n#23 0x555cbe781749 <unknown>\n#24 0x555cbe795562 <unknown>\n#25 0x7ff8a7cabf2b <unknown>\n#26 0x7ff8a7d3f65c <unknown>\n"
+      "error": "RuntimeError: MySchoolQuest loaded for high, but no lunch menu was extracted"
     },
     {
       "id": "unit4-menus",
@@ -3401,6 +3401,19 @@
       "allDay": true
     },
     {
+      "id": "usd-schoolfeed-leal-2026-12-07-in-order-to-receive-the-link-register-here-for-the-virtual-community-for",
+      "title": "in order to receive the link. REGISTER HERE for the virtual community forum",
+      "date": "2026-12-07",
+      "schools": [
+        "leal"
+      ],
+      "scope": "school",
+      "category": "general",
+      "source": "USD 116 School Feed — Leal Elementary",
+      "sourceUrl": "https://leal.usd116.org/index.php?pageID=smartSiteFeed&psqFeed=true&articleID=97520678",
+      "allDay": true
+    },
+    {
       "id": "usd-schoolfeed-paine-2026-12-07-in-order-to-receive-the-link-register-here-for-the-virtual-community-for",
       "title": "in order to receive the link. REGISTER HERE for the virtual community forum",
       "date": "2026-12-07",
@@ -3450,19 +3463,6 @@
       "category": "general",
       "source": "USD 116 School Feed — Urbana Sixth Grade Center",
       "sourceUrl": "https://sgc.usd116.org/index.php?pageID=smartSiteFeed&psqFeed=true&articleID=97520678",
-      "allDay": true
-    },
-    {
-      "id": "usd-schoolfeed-ums-2026-12-07-in-order-to-receive-the-link-register-here-for-the-virtual-community-for",
-      "title": "in order to receive the link. REGISTER HERE for the virtual community forum",
-      "date": "2026-12-07",
-      "schools": [
-        "ums"
-      ],
-      "scope": "school",
-      "category": "general",
-      "source": "USD 116 School Feed — Urbana Middle School",
-      "sourceUrl": "https://ums.usd116.org/index.php?pageID=smartSiteFeed&psqFeed=true&articleID=97520678",
       "allDay": true
     },
     {
@@ -4342,6 +4342,20 @@
       "end": "18:00"
     },
     {
+      "id": "usd-schoolfeed-leal-2026-12-09-zoom-please-note-you-will-need-to-register-for-this-option-by",
+      "title": "Zoom . Please note, you will need to register for this option by",
+      "date": "2026-12-09",
+      "schools": [
+        "leal"
+      ],
+      "scope": "school",
+      "category": "general",
+      "source": "USD 116 School Feed — Leal Elementary",
+      "sourceUrl": "https://leal.usd116.org/index.php?pageID=smartSiteFeed&psqFeed=true&articleID=97520678",
+      "start": "17:00",
+      "end": "18:00"
+    },
+    {
       "id": "usd-schoolfeed-paine-2026-12-09-zoom-please-note-you-will-need-to-register-for-this-option-by",
       "title": "Zoom . Please note, you will need to register for this option by",
       "date": "2026-12-09",
@@ -4394,20 +4408,6 @@
       "category": "general",
       "source": "USD 116 School Feed — Urbana Sixth Grade Center",
       "sourceUrl": "https://sgc.usd116.org/index.php?pageID=smartSiteFeed&psqFeed=true&articleID=97520678",
-      "start": "17:00",
-      "end": "18:00"
-    },
-    {
-      "id": "usd-schoolfeed-ums-2026-12-09-zoom-please-note-you-will-need-to-register-for-this-option-by",
-      "title": "Zoom . Please note, you will need to register for this option by",
-      "date": "2026-12-09",
-      "schools": [
-        "ums"
-      ],
-      "scope": "school",
-      "category": "general",
-      "source": "USD 116 School Feed — Urbana Middle School",
-      "sourceUrl": "https://ums.usd116.org/index.php?pageID=smartSiteFeed&psqFeed=true&articleID=97520678",
       "start": "17:00",
       "end": "18:00"
     },
@@ -4512,6 +4512,20 @@
       "end": "19:30"
     },
     {
+      "id": "usd-schoolfeed-leal-2026-12-09-in-the-uhs-auditorium",
+      "title": "in the UHS Auditorium",
+      "date": "2026-12-09",
+      "schools": [
+        "leal"
+      ],
+      "scope": "school",
+      "category": "general",
+      "source": "USD 116 School Feed — Leal Elementary",
+      "sourceUrl": "https://leal.usd116.org/index.php?pageID=smartSiteFeed&psqFeed=true&articleID=97520678",
+      "start": "18:30",
+      "end": "19:30"
+    },
+    {
       "id": "usd-schoolfeed-paine-2026-12-09-in-the-uhs-auditorium",
       "title": "in the UHS Auditorium",
       "date": "2026-12-09",
@@ -4564,20 +4578,6 @@
       "category": "general",
       "source": "USD 116 School Feed — Urbana Sixth Grade Center",
       "sourceUrl": "https://sgc.usd116.org/index.php?pageID=smartSiteFeed&psqFeed=true&articleID=97520678",
-      "start": "18:30",
-      "end": "19:30"
-    },
-    {
-      "id": "usd-schoolfeed-ums-2026-12-09-in-the-uhs-auditorium",
-      "title": "in the UHS Auditorium",
-      "date": "2026-12-09",
-      "schools": [
-        "ums"
-      ],
-      "scope": "school",
-      "category": "general",
-      "source": "USD 116 School Feed — Urbana Middle School",
-      "sourceUrl": "https://ums.usd116.org/index.php?pageID=smartSiteFeed&psqFeed=true&articleID=97520678",
       "start": "18:30",
       "end": "19:30"
     },
@@ -7471,7 +7471,7 @@
       "location": "FriendShop Bookstore"
     },
     {
-      "id": "u4-stm-0effff612b7d1e382d",
+      "id": "u4-stm-8cfe1cfded892d9643",
       "title": "Christmas Break",
       "date": "2026-12-21",
       "schools": [
@@ -7528,7 +7528,7 @@
       "endDate": "2027-01-01"
     },
     {
-      "id": "u4-bottenfield-72f22023cb111ca2c7",
+      "id": "u4-bottenfield-9945d3d1dc6ad54b44",
       "title": "No School - Winter Break",
       "date": "2026-12-21",
       "schools": [
@@ -7543,7 +7543,7 @@
       "weekdaysOnly": false
     },
     {
-      "id": "u4-franklin-6e874b9710ba0ffda0",
+      "id": "u4-franklin-9aff785c0ca5df3f31",
       "title": "No School- Winter Break",
       "date": "2026-12-21",
       "schools": [
@@ -7581,7 +7581,7 @@
       "weekdaysOnly": true
     },
     {
-      "id": "u4-district-b31e8cfa03f94b6fc8",
+      "id": "u4-district-fe5db345ad1f70cd0d",
       "title": "Winter Break",
       "date": "2026-12-21",
       "schools": [
@@ -7627,7 +7627,7 @@
       "endDate": "2026-12-31"
     },
     {
-      "id": "u4-westview-09fb08698f9714e929",
+      "id": "u4-westview-b3f92ce1fd1cf2bb14",
       "title": "Winter Break - No School",
       "date": "2026-12-21",
       "schools": [
@@ -7673,7 +7673,7 @@
       "weekdaysOnly": true
     },
     {
-      "id": "u4-howard-d44401f9a933a76e66",
+      "id": "u4-howard-0cab07f714bc8a0d24",
       "title": "Winter Break- No Student Attendancwe",
       "date": "2026-12-21",
       "schools": [
@@ -7775,7 +7775,7 @@
       "end": "19:30"
     },
     {
-      "id": "u4-barkstall-c96bb78cdf21abb2a7",
+      "id": "u4-barkstall-496337d05ddd174323",
       "title": "Winter Break",
       "date": "2026-12-22",
       "schools": [
@@ -7847,7 +7847,7 @@
       "location": "Senior Alcove"
     },
     {
-      "id": "u4-howard-9482159a848bc3ebcc",
+      "id": "u4-howard-a124ae4fa648cb6d05",
       "title": "3rd grade Hopes and Dreams Calls",
       "date": "2026-12-22",
       "schools": [
@@ -7861,7 +7861,7 @@
       "end": "12:15"
     },
     {
-      "id": "u4-garden-cc625e43f668a4e1d6",
+      "id": "u4-garden-6d802716e267ae1985",
       "title": "Building Council",
       "date": "2026-12-22",
       "schools": [
@@ -7935,7 +7935,7 @@
       "location": "Garden Hills Academy"
     },
     {
-      "id": "u4-garden-7ce6652ecc36eeeb98",
+      "id": "u4-garden-aaf530af907769ed44",
       "title": "Boys Basketball Practice",
       "date": "2026-12-22",
       "schools": [
@@ -7977,7 +7977,7 @@
       "end": "19:00"
     },
     {
-      "id": "u4-busey-61504b10e6c9b86db7",
+      "id": "u4-busey-9889c8447b444f7adf",
       "title": "CB Bobcat Spirit Day",
       "date": "2026-12-23",
       "schools": [
@@ -7990,7 +7990,7 @@
       "allDay": true
     },
     {
-      "id": "u4-barkstall-96cb04b9262ddad070",
+      "id": "u4-barkstall-d5bac539dc06469389",
       "title": "Winter Break",
       "date": "2026-12-23",
       "schools": [
@@ -8032,7 +8032,7 @@
       "location": "Main Library"
     },
     {
-      "id": "u4-howard-406baa256576221a4b",
+      "id": "u4-howard-ace27375f7eff04aae",
       "title": "Thrive in Conference Room",
       "date": "2026-12-23",
       "schools": [
@@ -8046,7 +8046,7 @@
       "end": "10:30"
     },
     {
-      "id": "u4-central-fd2736dcdb0fe58d91",
+      "id": "u4-central-392f81c53052f42d22",
       "title": "Swimming And Diving B V Vs Waubonsie Pentathalon",
       "date": "2026-12-23",
       "schools": [
@@ -8076,7 +8076,7 @@
       "location": "FriendShop Bookstore"
     },
     {
-      "id": "u4-jefferson-a675f9b032a45f68db",
+      "id": "u4-jefferson-75b8cd366e1b12d71f",
       "title": "D & D Club",
       "date": "2026-12-23",
       "schools": [
@@ -8135,7 +8135,7 @@
       "location": "Douglass Branch Library"
     },
     {
-      "id": "u4-garden-93ace46b6df08f90e1",
+      "id": "u4-garden-13f255875486cf30a0",
       "title": "Boys Basketball Practice",
       "date": "2026-12-23",
       "schools": [
@@ -8162,7 +8162,7 @@
       "allDay": true
     },
     {
-      "id": "u4-barkstall-445d90e229b9327638",
+      "id": "u4-barkstall-9492b3f22e37b01dca",
       "title": "Winter Break",
       "date": "2026-12-24",
       "schools": [
@@ -8247,7 +8247,7 @@
       "end": "17:15"
     },
     {
-      "id": "u4-garden-4d67eb6b41e95b4771",
+      "id": "u4-garden-3a40774d9ee6ad3278",
       "title": "Boys Basketball Practice",
       "date": "2026-12-24",
       "schools": [
@@ -8274,7 +8274,7 @@
       "allDay": true
     },
     {
-      "id": "u4-busey-ec601368a228cb0553",
+      "id": "u4-busey-211c48abf67d3cc281",
       "title": "University/College Color or Shirt Day",
       "date": "2026-12-25",
       "schools": [
@@ -8287,7 +8287,7 @@
       "allDay": true
     },
     {
-      "id": "u4-barkstall-367172f8ba2fcc9c16",
+      "id": "u4-barkstall-17256c15d096bc9308",
       "title": "Winter Break",
       "date": "2026-12-25",
       "schools": [
@@ -8330,7 +8330,7 @@
       "location": "Main Library"
     },
     {
-      "id": "u4-howard-e0ca0dcc97b9e67f4c",
+      "id": "u4-howard-ae9ddce0c9cb16c05e",
       "title": "2nd Grade Hopes and Dreams Calls",
       "date": "2026-12-25",
       "schools": [
@@ -8344,7 +8344,7 @@
       "end": "14:15"
     },
     {
-      "id": "u4-garden-675b923b4ca3642302",
+      "id": "u4-garden-917189bfc7ba625f74",
       "title": "Boys Basketball Practice",
       "date": "2026-12-25",
       "schools": [
@@ -8358,7 +8358,7 @@
       "end": "19:00"
     },
     {
-      "id": "u4-barkstall-af6bd5bd1bbd7f2ad0",
+      "id": "u4-barkstall-4339ae93e09c80c23f",
       "title": "Winter Break",
       "date": "2026-12-26",
       "schools": [
@@ -8415,7 +8415,7 @@
       "location": "FriendShop Bookstore"
     },
     {
-      "id": "u4-barkstall-21a9bbc2065e1124a3",
+      "id": "u4-barkstall-0edf55d1f83c99f2af",
       "title": "Winter Break",
       "date": "2026-12-27",
       "schools": [
@@ -8443,7 +8443,7 @@
       "location": "FriendShop Bookstore"
     },
     {
-      "id": "u4-central-de8107e8c5d436aac9",
+      "id": "u4-central-64898443f050035744",
       "title": "Basketball B V Vs Centralia Tournament",
       "date": "2026-12-28",
       "schools": [
@@ -8457,7 +8457,7 @@
       "location": "Centralia Tournament"
     },
     {
-      "id": "u4-barkstall-84e8179221bd92b53c",
+      "id": "u4-barkstall-59c5ee26a6bd63ff13",
       "title": "Winter Break",
       "date": "2026-12-28",
       "schools": [
@@ -8470,7 +8470,7 @@
       "allDay": true
     },
     {
-      "id": "u4-westview-5d921e2d2b238052bb",
+      "id": "u4-westview-11c52398e43e1cdd57",
       "title": "Winter Break - No School",
       "date": "2026-12-28",
       "schools": [
@@ -8587,7 +8587,7 @@
       "location": "Douglass Branch Library"
     },
     {
-      "id": "u4-garden-bfb5da38194b70071f",
+      "id": "u4-garden-6de1b846986040e695",
       "title": "Boys Basketball Practice",
       "date": "2026-12-28",
       "schools": [
@@ -8629,7 +8629,7 @@
       "sourceUrl": "https://schools.snap.app/Urbana/event/29645"
     },
     {
-      "id": "u4-central-655cecf9dbd53a8f8b",
+      "id": "u4-central-70c125495e98a1ba9f",
       "title": "Basketball B V Vs Centralia Tournament",
       "date": "2026-12-29",
       "schools": [
@@ -8643,7 +8643,7 @@
       "location": "Centralia Tournament"
     },
     {
-      "id": "u4-barkstall-40ecb43dc0764872df",
+      "id": "u4-barkstall-d758ed03358c520a65",
       "title": "Winter Break",
       "date": "2026-12-29",
       "schools": [
@@ -8713,7 +8713,7 @@
       "end": "10:30"
     },
     {
-      "id": "u4-central-9b269e764ce1354adf",
+      "id": "u4-central-84ed989244cd4926f3",
       "title": "Wrestling B Jv Vs Jv Wrestling Tourney - $15 Per Wrestler Or $200 Per Team With 15 Or More Wrestlers",
       "date": "2026-12-29",
       "schools": [
@@ -8773,7 +8773,7 @@
       "location": "Senior Alcove"
     },
     {
-      "id": "u4-howard-51ad8c9b1390ccccd1",
+      "id": "u4-howard-3ce00488220c5e7dc3",
       "title": "3rd grade Hopes and Dreams Calls",
       "date": "2026-12-29",
       "schools": [
@@ -8832,7 +8832,7 @@
       "location": "Douglass Branch Library"
     },
     {
-      "id": "u4-central-14dd5287c6f83485a3",
+      "id": "u4-central-6b3ca360109632b1f7",
       "title": "Basketball G Jv Vs Metamora",
       "date": "2026-12-29",
       "schools": [
@@ -8847,7 +8847,7 @@
       "location": "Metamora"
     },
     {
-      "id": "u4-garden-5890677ef5843e7a08",
+      "id": "u4-garden-18f1691ed4f02d7d8f",
       "title": "Boys Basketball Practice",
       "date": "2026-12-29",
       "schools": [
@@ -8875,7 +8875,7 @@
       "end": "19:30"
     },
     {
-      "id": "u4-central-7ded3e20cd28f41636",
+      "id": "u4-central-024d3785ebc96bfe29",
       "title": "Basketball G V Vs Metamora",
       "date": "2026-12-29",
       "schools": [
@@ -8890,7 +8890,7 @@
       "location": "Metamora"
     },
     {
-      "id": "u4-central-12a8173f0594695a0c",
+      "id": "u4-central-a9179ec5c2387a665e",
       "title": "Basketball B V Vs Centralia Tournament",
       "date": "2026-12-30",
       "schools": [
@@ -8904,7 +8904,7 @@
       "location": "Centralia Tournament"
     },
     {
-      "id": "u4-busey-b1d08d81078f59f9af",
+      "id": "u4-busey-6dfd1aed1e968ecd2c",
       "title": "CB Bobcat Spirit Day",
       "date": "2026-12-30",
       "schools": [
@@ -8917,7 +8917,7 @@
       "allDay": true
     },
     {
-      "id": "u4-barkstall-e7df702f61a8a8f139",
+      "id": "u4-barkstall-f30fa4ae07dfe4736e",
       "title": "Winter Break",
       "date": "2026-12-30",
       "schools": [
@@ -8974,7 +8974,7 @@
       "location": "Main Library"
     },
     {
-      "id": "u4-howard-2975357157fed8abbf",
+      "id": "u4-howard-457c666aff5296207b",
       "title": "Thrive in Conference Room",
       "date": "2026-12-30",
       "schools": [
@@ -9018,7 +9018,7 @@
       "location": "FriendShop Bookstore"
     },
     {
-      "id": "u4-jefferson-8db228deba901e3579",
+      "id": "u4-jefferson-c134c407e1096e2e4a",
       "title": "Art Club",
       "date": "2026-12-30",
       "schools": [
@@ -9062,7 +9062,7 @@
       "location": "Douglass Branch Library"
     },
     {
-      "id": "u4-garden-8a073931f182b666fe",
+      "id": "u4-garden-6d26327a6062a1e40c",
       "title": "Boys Basketball Practice",
       "date": "2026-12-30",
       "schools": [
@@ -9089,7 +9089,7 @@
       "allDay": true
     },
     {
-      "id": "u4-barkstall-3134c863c7240153a5",
+      "id": "u4-barkstall-5fccd52b46c9082733",
       "title": "Winter Break",
       "date": "2026-12-31",
       "schools": [
@@ -9193,7 +9193,7 @@
       "location": "FriendShop Bookstore"
     },
     {
-      "id": "u4-garden-2f99623dee8daabe93",
+      "id": "u4-garden-c93a6d015b94d773fc",
       "title": "Steward Meeting with Admin",
       "date": "2026-12-31",
       "schools": [
@@ -9237,7 +9237,7 @@
       "location": "Douglass Branch Library"
     },
     {
-      "id": "u4-garden-01454b65b21f5c135c",
+      "id": "u4-garden-f6f1a89e04155a783f",
       "title": "Boys Basketball Practice",
       "date": "2026-12-31",
       "schools": [
@@ -9320,7 +9320,7 @@
       "allDay": true
     },
     {
-      "id": "u4-busey-972310d73df39736f3",
+      "id": "u4-busey-6680fae73728b2b01d",
       "title": "University/College Color or Shirt Day",
       "date": "2027-01-01",
       "schools": [
@@ -9333,7 +9333,7 @@
       "allDay": true
     },
     {
-      "id": "u4-barkstall-eb9b9e9af785f25107",
+      "id": "u4-barkstall-304f576a955a2f1cdb",
       "title": "Winter Break",
       "date": "2027-01-01",
       "schools": [
@@ -9390,7 +9390,7 @@
       "location": "Main Library"
     },
     {
-      "id": "u4-howard-ebc5b28e6031dc3382",
+      "id": "u4-howard-2c6802dbd4366d4932",
       "title": "2nd Grade Hopes and Dreams Calls",
       "date": "2027-01-01",
       "schools": [
@@ -9418,7 +9418,7 @@
       "end": "17:15"
     },
     {
-      "id": "u4-garden-8f9cea598bd5cf76cb",
+      "id": "u4-garden-41cbd80e472f74e59e",
       "title": "Boys Basketball Practice",
       "date": "2027-01-01",
       "schools": [
@@ -9432,7 +9432,7 @@
       "end": "19:00"
     },
     {
-      "id": "u4-central-7a1a28474862a4388f",
+      "id": "u4-central-347c3e7fa8e3261d42",
       "title": "Basketball B S Vs Central Jv Tournament",
       "date": "2027-01-02",
       "schools": [
@@ -9446,7 +9446,7 @@
       "location": "Combes Gym"
     },
     {
-      "id": "u4-barkstall-eb96524a49b14f6e46",
+      "id": "u4-barkstall-bd5f5d54dc05b5a623",
       "title": "Winter Break",
       "date": "2027-01-02",
       "schools": [
@@ -9647,7 +9647,7 @@
       "end": "16:00"
     },
     {
-      "id": "u4-barkstall-a5b963cba2db307e74",
+      "id": "u4-barkstall-77519b5040185c38e5",
       "title": "Winter Break",
       "date": "2027-01-03",
       "schools": [
@@ -9792,7 +9792,7 @@
       "allDay": true
     },
     {
-      "id": "u4-central-86bbdf5681e10702f9",
+      "id": "u4-central-436283b9b1983f04dc",
       "title": "Basketball B S Vs Central Jv Tournament",
       "date": "2027-01-04",
       "schools": [
@@ -9806,7 +9806,7 @@
       "location": "Combes Gym"
     },
     {
-      "id": "u4-stm-953a26ebd73c58b05c",
+      "id": "u4-stm-898594b5455836591f",
       "title": "Faculty In-Service",
       "date": "2027-01-04",
       "schools": [
@@ -9819,7 +9819,7 @@
       "allDay": true
     },
     {
-      "id": "u4-district-bcb48826599d2b7434",
+      "id": "u4-district-bcbba0b7f85dd99be9",
       "title": "Institute Day (no school for students)",
       "date": "2027-01-04",
       "schools": [
@@ -9849,7 +9849,7 @@
       "allDay": true
     },
     {
-      "id": "u4-howard-444db1f0c126a3daf5",
+      "id": "u4-howard-5f1c98e77678d16e5e",
       "title": "Institute Day - No Student Attendance",
       "date": "2027-01-04",
       "schools": [
@@ -9904,7 +9904,7 @@
       "allDay": true
     },
     {
-      "id": "u4-cecc-5b8bed2f1c79a9f5a8",
+      "id": "u4-cecc-603c6803b16de5f597",
       "title": "No School",
       "date": "2027-01-04",
       "schools": [
@@ -9943,7 +9943,7 @@
       "allDay": true
     },
     {
-      "id": "u4-bottenfield-6e7577c68ffbbbd11d",
+      "id": "u4-bottenfield-a3cf3f6db9768d164b",
       "title": "No School for Students- Institute Day",
       "date": "2027-01-04",
       "schools": [
@@ -9999,7 +9999,7 @@
       "source": "CDL 2026–27 Calendar"
     },
     {
-      "id": "u4-centennial-39eaa4c64c62de912a",
+      "id": "u4-centennial-0cd723800c8a8f5c45",
       "title": "SIP Day (no school for students)",
       "date": "2027-01-04",
       "schools": [
@@ -10012,7 +10012,7 @@
       "allDay": true
     },
     {
-      "id": "u4-westview-8d9347a29feba31827",
+      "id": "u4-westview-db15f486e4be9e490b",
       "title": "School Improvement Day - No School",
       "date": "2027-01-04",
       "schools": [
@@ -10071,7 +10071,7 @@
       "allDay": true
     },
     {
-      "id": "u4-barkstall-4b3a8ee07efddb3a16",
+      "id": "u4-barkstall-0947279fefce6cded7",
       "title": "Winter Break",
       "date": "2027-01-04",
       "schools": [
@@ -10099,7 +10099,7 @@
       "sourceUrl": "https://schools.snap.app/Urbana/event/28255"
     },
     {
-      "id": "u4-garden-13ea3c9d17766a5edf",
+      "id": "u4-garden-9ecc8abeff504ef333",
       "title": "Building Led Institute Day - TAs present",
       "date": "2027-01-04",
       "schools": [
@@ -10216,7 +10216,7 @@
       "end": "17:30"
     },
     {
-      "id": "u4-garden-cb0b025538693c4eec",
+      "id": "u4-garden-1f85bd86586213995f",
       "title": "Boys Basketball Practice",
       "date": "2027-01-04",
       "schools": [
@@ -10258,7 +10258,7 @@
       "end": "18:30"
     },
     {
-      "id": "u4-ipa-9b1ae854f0e5a1efce",
+      "id": "u4-ipa-5b1686177909b7c49d",
       "title": "Boys BB Practice",
       "date": "2027-01-04",
       "schools": [
@@ -10311,7 +10311,7 @@
       "allDay": true
     },
     {
-      "id": "u4-stm-5edc2ddfe9ca265715",
+      "id": "u4-stm-f68eecc6e4680fc837",
       "title": "Green Bell 1",
       "date": "2027-01-05",
       "schools": [
@@ -10324,7 +10324,7 @@
       "allDay": true
     },
     {
-      "id": "u4-cecc-d69a92e031e521d5c2",
+      "id": "u4-cecc-5c9d3ff921bb7553a4",
       "title": "No School",
       "date": "2027-01-05",
       "schools": [
@@ -10467,7 +10467,7 @@
       "location": "Uni 218"
     },
     {
-      "id": "u4-howard-17b84d4074050fa4ef",
+      "id": "u4-howard-145a42e91978be7ff2",
       "title": "3rd grade Hopes and Dreams Calls",
       "date": "2027-01-05",
       "schools": [
@@ -10481,7 +10481,7 @@
       "end": "12:15"
     },
     {
-      "id": "u4-robeson-7f886cd7910bd61740",
+      "id": "u4-robeson-1565d89bb3316fd18e",
       "title": "Spanish Club Intermediate group",
       "date": "2027-01-05",
       "schools": [
@@ -10584,7 +10584,7 @@
       "end": "18:00"
     },
     {
-      "id": "u4-central-2c18b919a3ada5d78c",
+      "id": "u4-central-bf7cf8958df376dd1b",
       "title": "Basketball B S Vs Centennial",
       "date": "2027-01-05",
       "schools": [
@@ -10599,7 +10599,7 @@
       "location": "Combes Gym"
     },
     {
-      "id": "u4-central-3f797e621094b9c7b0",
+      "id": "u4-central-2e9696f1a71bd8c4f1",
       "title": "Basketball G Jv Vs Centennial",
       "date": "2027-01-05",
       "schools": [
@@ -10629,7 +10629,7 @@
       "location": "IPA gym"
     },
     {
-      "id": "u4-garden-ee0ddcf9abcbeb8d14",
+      "id": "u4-garden-1441c2831afc8d3440",
       "title": "Boys Basketball Practice",
       "date": "2027-01-05",
       "schools": [
@@ -10757,7 +10757,7 @@
       "end": "20:00"
     },
     {
-      "id": "u4-central-9ab4ebf2827dae4ced",
+      "id": "u4-central-cdc4cbbcdb68730432",
       "title": "Basketball G V Vs Centennial",
       "date": "2027-01-05",
       "schools": [
@@ -10801,7 +10801,7 @@
       "location": "Douglass Branch Library"
     },
     {
-      "id": "u4-central-6d20d681246bca1b46",
+      "id": "u4-central-b4edd685ae22ee3755",
       "title": "Basketball B V Vs Centennial",
       "date": "2027-01-05",
       "schools": [
@@ -10816,7 +10816,7 @@
       "location": "Combes Gym"
     },
     {
-      "id": "u4-busey-ca01b510145c3a33d6",
+      "id": "u4-busey-cafc39566a2f3481fe",
       "title": "CB Bobcat Spirit Day",
       "date": "2027-01-06",
       "schools": [
@@ -10842,7 +10842,7 @@
       "allDay": true
     },
     {
-      "id": "u4-stm-2d9e864135205382d7",
+      "id": "u4-stm-f1c60a3d1f57fecb07",
       "title": "Gold Bell 1",
       "date": "2027-01-06",
       "schools": [
@@ -10910,7 +10910,7 @@
       "location": "Main Library"
     },
     {
-      "id": "u4-howard-f8b588f03363b0a050",
+      "id": "u4-howard-4954af2684ba653021",
       "title": "Thrive in Conference Room",
       "date": "2027-01-06",
       "schools": [
@@ -10954,7 +10954,7 @@
       "location": "FriendShop Bookstore"
     },
     {
-      "id": "u4-jefferson-ad8cb7ff596a78f463",
+      "id": "u4-jefferson-ffb0715941c509e324",
       "title": "D & D Club",
       "date": "2027-01-06",
       "schools": [
@@ -10969,7 +10969,7 @@
       "location": "Library"
     },
     {
-      "id": "u4-robeson-c365309e6afecce304",
+      "id": "u4-robeson-733d5fe4a72d9710f9",
       "title": "Spanish Club Beginners group",
       "date": "2027-01-06",
       "schools": [
@@ -11072,7 +11072,7 @@
       "location": "Franklin Steam Academy"
     },
     {
-      "id": "u4-ipa-c4fcf05426ad309762",
+      "id": "u4-ipa-f426be92f824c186fb",
       "title": "BBB vs. Franklin (away)",
       "date": "2027-01-06",
       "schools": [
@@ -11101,7 +11101,7 @@
       "location": "Away - DANVILLE NORTHRIDGE"
     },
     {
-      "id": "u4-central-9569f69266633474e4",
+      "id": "u4-central-db36b5b6d16d92f36e",
       "title": "Swimming And Diving B V Vs Centennial",
       "date": "2027-01-06",
       "schools": [
@@ -11116,7 +11116,7 @@
       "location": "Unit 4 Pool"
     },
     {
-      "id": "u4-garden-5eeab099ebf0ebbdb9",
+      "id": "u4-garden-33d9c9bd798870ddbe",
       "title": "8th Grade Boys Basketball vs JW Eater JHS Rantoul (home)",
       "date": "2027-01-06",
       "schools": [
@@ -11130,7 +11130,7 @@
       "end": "18:30"
     },
     {
-      "id": "u4-garden-33875612784579ac2b",
+      "id": "u4-garden-e97e2808ad3eea3a28",
       "title": "Boys Basketball Practice",
       "date": "2027-01-06",
       "schools": [
@@ -11144,7 +11144,7 @@
       "end": "19:00"
     },
     {
-      "id": "u4-franklin-4d7880babb4db37cae",
+      "id": "u4-franklin-8466e2c0fa9f1c70b1",
       "title": "Knights BBB-MS Boys - VS International Prep Academy (Game)",
       "date": "2027-01-06",
       "schools": [
@@ -11188,7 +11188,7 @@
       "sourceUrl": "https://schools.snap.app/Urbana/event/28600"
     },
     {
-      "id": "u4-central-7767795d85416e2529",
+      "id": "u4-central-ba4bb7aa4a169f8d8c",
       "title": "Wrestling B V Vs Urbana High School - Twin City Wrestling",
       "date": "2027-01-06",
       "schools": [
@@ -11217,7 +11217,7 @@
       "end": "18:30"
     },
     {
-      "id": "u4-central-63335bdfc554deaf13",
+      "id": "u4-central-6780c2e668f975097a",
       "title": "Basketball G F Vs Normal Community High School",
       "date": "2027-01-06",
       "schools": [
@@ -11232,7 +11232,7 @@
       "location": "Combes Gym"
     },
     {
-      "id": "u4-central-b3bfa405cc442c88a1",
+      "id": "u4-central-3ed2d65e1d78e34afe",
       "title": "Basketball JV B vs Centennial",
       "date": "2027-01-06",
       "schools": [
@@ -11261,7 +11261,7 @@
       "location": "Westview Elementary"
     },
     {
-      "id": "u4-central-bd55137408918d2c63",
+      "id": "u4-central-601c34296576c86db6",
       "title": "Basketball JV G vs Centennial",
       "date": "2027-01-06",
       "schools": [
@@ -11288,7 +11288,7 @@
       "allDay": true
     },
     {
-      "id": "u4-garden-b63e5a8b1d6803286d",
+      "id": "u4-garden-a668936e6e51cb153d",
       "title": "Grand Canyon University providing Pizza in Teachers Lounge",
       "date": "2027-01-07",
       "schools": [
@@ -11301,7 +11301,7 @@
       "allDay": true
     },
     {
-      "id": "u4-stm-a865aa22edbcfc3160",
+      "id": "u4-stm-71230a25414624ec17",
       "title": "Green Bell 2 All School Mass",
       "date": "2027-01-07",
       "schools": [
@@ -11464,7 +11464,7 @@
       "location": "Douglass Branch Library"
     },
     {
-      "id": "u4-stratton-96cc05f2f660fabe10",
+      "id": "u4-stratton-bb90a98915e9d9ca48",
       "title": "Open Table Night",
       "date": "2027-01-07",
       "schools": [
@@ -11523,7 +11523,7 @@
       "location": "Away - URBANA MIDDLE SCHOOL"
     },
     {
-      "id": "u4-franklin-fc647305a6a237b8d5",
+      "id": "u4-franklin-6397d529dbfd980091",
       "title": "Knights BBB-MS Boys @ Urbana Middle School (Game)",
       "date": "2027-01-07",
       "schools": [
@@ -11568,7 +11568,7 @@
       "location": "Urbana Middle School"
     },
     {
-      "id": "u4-jefferson-69b63a58f8a83f725c",
+      "id": "u4-jefferson-558dbb23ee7d764346",
       "title": "VOLLEYBALL @ Urbana",
       "date": "2027-01-07",
       "schools": [
@@ -11612,7 +11612,7 @@
       "sourceUrl": "https://schools.snap.app/Uni/event/5027"
     },
     {
-      "id": "u4-garden-6d99e301b7b7ce00f6",
+      "id": "u4-garden-e020dc5a73e2381e10",
       "title": "Boys Basketball Practice",
       "date": "2027-01-07",
       "schools": [
@@ -11697,7 +11697,7 @@
       "end": "20:00"
     },
     {
-      "id": "u4-garden-02e4cfb4132789c1d5",
+      "id": "u4-garden-e81c130532afad1938",
       "title": "8th Grade Boys Basketball vs Uni High School (8th Grade Night)",
       "date": "2027-01-07",
       "schools": [
@@ -11711,7 +11711,7 @@
       "end": "19:30"
     },
     {
-      "id": "u4-central-d057b226e87ee46c0b",
+      "id": "u4-central-9624c0ee8181284cb8",
       "title": "Basketball B F Vs Normal",
       "date": "2027-01-07",
       "schools": [
@@ -11741,7 +11741,7 @@
       "sourceUrl": "https://schools.snap.app/Uni/event/4896"
     },
     {
-      "id": "u4-ipa-2e5f22d9b1f8d350f7",
+      "id": "u4-ipa-eb94604ad2b36821a3",
       "title": "Boys BB Practice",
       "date": "2027-01-07",
       "schools": [
@@ -11770,7 +11770,7 @@
       "location": "Main Library"
     },
     {
-      "id": "u4-franklin-dcc1def5b81ad6a2e0",
+      "id": "u4-franklin-884d240b1eb3c8f39d",
       "title": "Franklin STEAM Week's Family Involvement Day",
       "date": "2027-01-08",
       "schools": [
@@ -11783,7 +11783,7 @@
       "allDay": true
     },
     {
-      "id": "u4-stm-c9fa5479bd7030740f",
+      "id": "u4-stm-b36900715de64b4544",
       "title": "Gold Bell 1",
       "date": "2027-01-08",
       "schools": [
@@ -11822,7 +11822,7 @@
       "allDay": true
     },
     {
-      "id": "u4-busey-1c3e4f8d6ea462da88",
+      "id": "u4-busey-f52540da041397d504",
       "title": "University/College Color or Shirt Day",
       "date": "2027-01-08",
       "schools": [
@@ -11865,7 +11865,7 @@
       "location": "FriendShop Bookstore"
     },
     {
-      "id": "u4-howard-dcb60555c125a0db37",
+      "id": "u4-howard-5ba265f4fe87cc2a8c",
       "title": "2nd Grade Hopes and Dreams Calls",
       "date": "2027-01-08",
       "schools": [
@@ -11937,7 +11937,7 @@
       "end": "18:00"
     },
     {
-      "id": "u4-central-fe4ad2d08f7317e417",
+      "id": "u4-central-d9235aeb0e1bc91881",
       "title": "Basketball B S Vs Notre Dame High School",
       "date": "2027-01-08",
       "schools": [
@@ -11952,7 +11952,7 @@
       "location": "North Gym"
     },
     {
-      "id": "u4-central-f97637162a1d3a336c",
+      "id": "u4-central-6a2bd9bc17bb545ca1",
       "title": "Basketball G Jv Vs Notre Dame High School",
       "date": "2027-01-08",
       "schools": [
@@ -11967,7 +11967,7 @@
       "location": "Combes Gym"
     },
     {
-      "id": "u4-garden-882d88d87a8601c5e6",
+      "id": "u4-garden-641b586d6e6c9eff85",
       "title": "Boys Basketball Practice",
       "date": "2027-01-08",
       "schools": [
@@ -12053,7 +12053,7 @@
       "sourceUrl": "https://schools.snap.app/Urbana/event/28646"
     },
     {
-      "id": "u4-central-ba6780c1798309bca3",
+      "id": "u4-central-012fee974f55351e1a",
       "title": "Basketball G V Vs Notre Dame High School",
       "date": "2027-01-08",
       "schools": [
@@ -12083,7 +12083,7 @@
       "sourceUrl": "https://schools.snap.app/Uni/event/4819"
     },
     {
-      "id": "u4-ipa-eaf793ac92311609a5",
+      "id": "u4-ipa-89279a6fcea933abe8",
       "title": "Boys BB Practice",
       "date": "2027-01-08",
       "schools": [
@@ -12183,7 +12183,7 @@
       "sourceUrl": "https://schools.snap.app/Urbana/event/28782"
     },
     {
-      "id": "u4-central-086ba7accde639968b",
+      "id": "u4-central-8ea70fd1274d1c0c10",
       "title": "Basketball B V Vs Notre Dame High School",
       "date": "2027-01-08",
       "schools": [
@@ -12198,7 +12198,7 @@
       "location": "Combes Gym"
     },
     {
-      "id": "u4-central-3e66cfb8b468903f8c",
+      "id": "u4-central-c165431ec89c6b2205",
       "title": "Swimming And Diving B V Vs Charger Invitational",
       "date": "2027-01-09",
       "schools": [
@@ -12270,7 +12270,7 @@
       "end": "10:00"
     },
     {
-      "id": "u4-central-3e9ee064c3c39c240f",
+      "id": "u4-central-6e4eeb94931f41b6f0",
       "title": "Cheerleaders G V Vs Dundee- Crown High School",
       "date": "2027-01-09",
       "schools": [
@@ -12313,7 +12313,7 @@
       "sourceUrl": "https://schools.snap.app/Urbana/event/28327"
     },
     {
-      "id": "u4-central-d28eeac8fc48009dd8",
+      "id": "u4-central-52ad4aef5a2bf500ff",
       "title": "Wrestling B V Vs Morton Invite - Morton Wrestling Invite",
       "date": "2027-01-09",
       "schools": [
@@ -12475,7 +12475,7 @@
       "allDay": true
     },
     {
-      "id": "u4-stm-3b8b67b792827c5465",
+      "id": "u4-stm-c6e94bf95ffd857c1e",
       "title": "Maroon Day",
       "date": "2027-01-11",
       "schools": [
@@ -12560,7 +12560,7 @@
       "location": "Main Library"
     },
     {
-      "id": "u4-jefferson-1c1fc4d7036f1baedb",
+      "id": "u4-jefferson-79f604f03386903004",
       "title": "Faculty Meeting",
       "date": "2027-01-11",
       "schools": [
@@ -12661,7 +12661,7 @@
       "end": "17:30"
     },
     {
-      "id": "u4-jefferson-6e2fa442d50f8a1a6c",
+      "id": "u4-jefferson-112b91001a26738448",
       "title": "BBB @ Franklin",
       "date": "2027-01-11",
       "schools": [
@@ -12705,7 +12705,7 @@
       "location": "IPA gym"
     },
     {
-      "id": "u4-garden-268e82c84239573313",
+      "id": "u4-garden-0532dbb44d418b3157",
       "title": "Boys Basketball Practice",
       "date": "2027-01-11",
       "schools": [
@@ -12735,7 +12735,7 @@
       "location": "HOME -"
     },
     {
-      "id": "u4-franklin-ce29d3da749c9e8d69",
+      "id": "u4-franklin-8ac0560a2a4578d6d2",
       "title": "Knights BBB-MS Boys - VS Jefferson Middle School (Game)",
       "date": "2027-01-11",
       "schools": [
@@ -12750,7 +12750,7 @@
       "location": "HOME -"
     },
     {
-      "id": "u4-district-0f01a21f627ef7f2b1",
+      "id": "u4-district-802b738a4bcdf58b19",
       "title": "Board of Education Regular Meeting",
       "date": "2027-01-11",
       "schools": [
@@ -12882,7 +12882,7 @@
       "location": "Garden Hills Academy"
     },
     {
-      "id": "u4-stm-4f9d1642b3908d403a",
+      "id": "u4-stm-d0e44e716425d3e8cf",
       "title": "Green Bell 1",
       "date": "2027-01-12",
       "schools": [
@@ -12909,7 +12909,7 @@
       "location": "Garden Hills Academy"
     },
     {
-      "id": "u4-kenwood-5c801f5e267f45bc8e",
+      "id": "u4-kenwood-bce73efd67eb7f89ac",
       "title": "REPORT CAR DISTRIBUTION",
       "date": "2027-01-12",
       "schools": [
@@ -12922,7 +12922,7 @@
       "allDay": true
     },
     {
-      "id": "u4-westview-1427342fc28d477fe3",
+      "id": "u4-westview-4a17f7a47b8e396570",
       "title": "Report Card Distribution - 4:00 pm",
       "date": "2027-01-12",
       "schools": [
@@ -13025,7 +13025,7 @@
       "location": "Uni 218"
     },
     {
-      "id": "u4-howard-ccbdd2a1e183174df8",
+      "id": "u4-howard-bd9b78ea122ed88cbb",
       "title": "3rd grade Hopes and Dreams Calls",
       "date": "2027-01-12",
       "schools": [
@@ -13039,7 +13039,7 @@
       "end": "12:15"
     },
     {
-      "id": "u4-robeson-64c29356f403392ee2",
+      "id": "u4-robeson-070ed390b5b5f7322b",
       "title": "Beginner Chess Club",
       "date": "2027-01-12",
       "schools": [
@@ -13053,7 +13053,7 @@
       "end": "15:30"
     },
     {
-      "id": "u4-robeson-3fad5a0f271abca39c",
+      "id": "u4-robeson-663f729826cefcaf43",
       "title": "Spanish Club Intermediate group",
       "date": "2027-01-12",
       "schools": [
@@ -13067,7 +13067,7 @@
       "end": "15:45"
     },
     {
-      "id": "u4-robeson-1ee7cb00f05c915208",
+      "id": "u4-robeson-3e02376d00e6a093d2",
       "title": "Report Card Distribution",
       "date": "2027-01-12",
       "schools": [
@@ -13201,7 +13201,7 @@
       "location": "Urbana Middle School"
     },
     {
-      "id": "u4-jefferson-3a715bc8783fc825a8",
+      "id": "u4-jefferson-158324b621239eec47",
       "title": "BBB @ Urbana",
       "date": "2027-01-12",
       "schools": [
@@ -13215,7 +13215,7 @@
       "end": "17:30"
     },
     {
-      "id": "u4-central-4f95b88ea044be998e",
+      "id": "u4-central-0aeba3bd40e56b1161",
       "title": "Basketball B S Vs Normal West",
       "date": "2027-01-12",
       "schools": [
@@ -13230,7 +13230,7 @@
       "location": "Combes Gym"
     },
     {
-      "id": "u4-central-0fa329e64f790436f0",
+      "id": "u4-central-96529aedd94874b2c1",
       "title": "Basketball G Jv Vs Normal West",
       "date": "2027-01-12",
       "schools": [
@@ -13259,7 +13259,7 @@
       "sourceUrl": "https://schools.snap.app/Urbana/event/28541"
     },
     {
-      "id": "u4-central-461f08c1891c7dd288",
+      "id": "u4-central-ceecbe52d0976d4c1f",
       "title": "Swimming And Diving B V Vs Normal U-high",
       "date": "2027-01-12",
       "schools": [
@@ -13274,7 +13274,7 @@
       "location": "Unit 4 Pool"
     },
     {
-      "id": "u4-jefferson-326780cb0c1a3e7071",
+      "id": "u4-jefferson-bab3ed04376e6837fb",
       "title": "VOLLEYBALL vs. Franklin",
       "date": "2027-01-12",
       "schools": [
@@ -13303,7 +13303,7 @@
       "location": "Ellsworth Dansby Jr. Magnet"
     },
     {
-      "id": "u4-garden-234d8d5cbdf1c45fa7",
+      "id": "u4-garden-b9c8ba0c791a764ebc",
       "title": "Boys Basketball Practice",
       "date": "2027-01-12",
       "schools": [
@@ -13333,7 +13333,7 @@
       "location": "Away - JEFFERSON MIDDLE SCHOOL"
     },
     {
-      "id": "u4-franklin-39a89d721905589a9d",
+      "id": "u4-franklin-e8fc08d5d95331945d",
       "title": "Knights VB-MS Girls @ Jefferson Middle School (Game)",
       "date": "2027-01-12",
       "schools": [
@@ -13448,7 +13448,7 @@
       "end": "20:00"
     },
     {
-      "id": "u4-central-091cbf74073be39360",
+      "id": "u4-central-5611dee0c73c3fdfe0",
       "title": "Basketball G V Vs Normal West",
       "date": "2027-01-12",
       "schools": [
@@ -13552,7 +13552,7 @@
       "sourceUrl": "https://schools.snap.app/Urbana/event/28792"
     },
     {
-      "id": "u4-central-ce63e158b3a02913ab",
+      "id": "u4-central-6aee62c85e4714140c",
       "title": "Basketball B V Vs Normal West",
       "date": "2027-01-12",
       "schools": [
@@ -13567,7 +13567,7 @@
       "location": "Combes Gym"
     },
     {
-      "id": "u4-busey-154e991e1d8e3b0266",
+      "id": "u4-busey-7319e54a62a006b9a1",
       "title": "CB Bobcat Spirit Day",
       "date": "2027-01-13",
       "schools": [
@@ -13580,7 +13580,7 @@
       "allDay": true
     },
     {
-      "id": "u4-stm-0ad3c828bb250263b8",
+      "id": "u4-stm-33bc3f11c105e268b9",
       "title": "Gold Bell 1",
       "date": "2027-01-13",
       "schools": [
@@ -13593,7 +13593,7 @@
       "allDay": true
     },
     {
-      "id": "u4-garden-ca2607d425f762bc39",
+      "id": "u4-garden-4fa5d03e2014901935",
       "title": "IEP",
       "date": "2027-01-13",
       "schools": [
@@ -13621,7 +13621,7 @@
       "location": "Main Library"
     },
     {
-      "id": "u4-howard-8832ba83c6eefff308",
+      "id": "u4-howard-643d4eae9298c1a27c",
       "title": "Thrive in Conference Room",
       "date": "2027-01-13",
       "schools": [
@@ -13665,7 +13665,7 @@
       "location": "FriendShop Bookstore"
     },
     {
-      "id": "u4-jefferson-e3491e3a635b3d922d",
+      "id": "u4-jefferson-448bceaedc880c15fc",
       "title": "Art Club",
       "date": "2027-01-13",
       "schools": [
@@ -13680,7 +13680,7 @@
       "location": "Art Room"
     },
     {
-      "id": "u4-robeson-82f84aff0123c0160f",
+      "id": "u4-robeson-eab9b67d6b38ca82cf",
       "title": "Spanish Club Beginners group",
       "date": "2027-01-13",
       "schools": [
@@ -13781,7 +13781,7 @@
       "end": "17:30"
     },
     {
-      "id": "u4-garden-d88df23a8f24798be9",
+      "id": "u4-garden-0a765ff212fd794da2",
       "title": "Boys Basketball Practice",
       "date": "2027-01-13",
       "schools": [
@@ -13795,7 +13795,7 @@
       "end": "19:00"
     },
     {
-      "id": "u4-central-60966d1a4f1b235c57",
+      "id": "u4-central-faae8e540f77c459cc",
       "title": "Wrestling B V Vs Normal Community High School",
       "date": "2027-01-13",
       "schools": [
@@ -13824,7 +13824,7 @@
       "end": "18:30"
     },
     {
-      "id": "u4-central-dfd0902701c89c86cd",
+      "id": "u4-central-0a190ecfbcf18c11e1",
       "title": "Basketball G Jv Vs Springfield",
       "date": "2027-01-13",
       "schools": [
@@ -13899,7 +13899,7 @@
       "sourceUrl": "https://schools.snap.app/Uni/event/4557"
     },
     {
-      "id": "u4-robeson-b95a97024f574687d9",
+      "id": "u4-robeson-b1787ec3c90a3b062d",
       "title": "Girl Scouts",
       "date": "2027-01-13",
       "schools": [
@@ -13913,7 +13913,7 @@
       "end": "19:30"
     },
     {
-      "id": "u4-central-eb8bf09b535d987ea3",
+      "id": "u4-central-443a40007a75a35d64",
       "title": "Basketball G V Vs Springfield",
       "date": "2027-01-13",
       "schools": [
@@ -13928,7 +13928,7 @@
       "location": "Combes Gym"
     },
     {
-      "id": "u4-stm-bbf57c2f0898f35187",
+      "id": "u4-stm-cc222daff7d13d4760",
       "title": "Parent Association Meeting",
       "date": "2027-01-13",
       "schools": [
@@ -13942,7 +13942,7 @@
       "end": "20:00"
     },
     {
-      "id": "u4-stm-f86c7ce7bc741b7ebe",
+      "id": "u4-stm-4947d0815d89d0f8ba",
       "title": "Green Bell 1",
       "date": "2027-01-14",
       "schools": [
@@ -14206,7 +14206,7 @@
       "end": "18:45"
     },
     {
-      "id": "u4-garden-d7a88d5783d2657876",
+      "id": "u4-garden-291c13b520827e02b1",
       "title": "Boys Basketball Practice",
       "date": "2027-01-14",
       "schools": [
@@ -14249,7 +14249,7 @@
       "sourceUrl": "https://schools.snap.app/Urbana/event/28663"
     },
     {
-      "id": "u4-central-256d07a33b5167acff",
+      "id": "u4-central-9338b54e00241f6fe5",
       "title": "Wrestling B V Vs Normal Community High School",
       "date": "2027-01-14",
       "schools": [
@@ -14364,7 +14364,7 @@
       "end": "20:00"
     },
     {
-      "id": "u4-central-23941b39861ae9eab9",
+      "id": "u4-central-ee6161d70746c711af",
       "title": "Basketball B F Vs St. Joe",
       "date": "2027-01-14",
       "schools": [
@@ -14409,7 +14409,7 @@
       "sourceUrl": "https://schools.snap.app/Uni/event/4907"
     },
     {
-      "id": "u4-ipa-a8e0e49212306b09fb",
+      "id": "u4-ipa-dd5364f0249863d2b1",
       "title": "Boys BB Practice",
       "date": "2027-01-14",
       "schools": [
@@ -14481,7 +14481,7 @@
       "end": "20:00"
     },
     {
-      "id": "u4-stm-baa15ef34b2f5077e5",
+      "id": "u4-stm-62ea6dc224bc7c98d6",
       "title": "Gold Bell 1",
       "date": "2027-01-15",
       "schools": [
@@ -14554,7 +14554,7 @@
       "allDay": true
     },
     {
-      "id": "u4-busey-9e0aa6fef362f49432",
+      "id": "u4-busey-b171f6f274f0554989",
       "title": "University/College Color or Shirt Day",
       "date": "2027-01-15",
       "schools": [
@@ -14651,7 +14651,7 @@
       "start": "13:25"
     },
     {
-      "id": "u4-howard-af5c8875e96f67f949",
+      "id": "u4-howard-feec8d1b2e7e649cc1",
       "title": "2nd Grade Hopes and Dreams Calls",
       "date": "2027-01-15",
       "schools": [
@@ -14752,7 +14752,7 @@
       "end": "18:00"
     },
     {
-      "id": "u4-central-f6de313a6a52b32c22",
+      "id": "u4-central-6495c30143e36c909a",
       "title": "Basketball B S Vs Centennial",
       "date": "2027-01-15",
       "schools": [
@@ -14767,7 +14767,7 @@
       "location": "Centennial"
     },
     {
-      "id": "u4-central-ffd8da47f4ddab792c",
+      "id": "u4-central-8e443a7f801d93008e",
       "title": "Basketball G Jv Vs Centennial",
       "date": "2027-01-15",
       "schools": [
@@ -14782,7 +14782,7 @@
       "location": "Centennial"
     },
     {
-      "id": "u4-garden-c23174da4039a0a543",
+      "id": "u4-garden-34040786a0a046b9a5",
       "title": "Boys Basketball Practice",
       "date": "2027-01-15",
       "schools": [
@@ -14811,7 +14811,7 @@
       "location": "Main Library"
     },
     {
-      "id": "u4-central-803a8330d3d62fb1e9",
+      "id": "u4-central-9a856bcb41afc08df9",
       "title": "Swimming And Diving B V Vs Carl Sandburg Diving",
       "date": "2027-01-15",
       "schools": [
@@ -14840,7 +14840,7 @@
       "sourceUrl": "https://schools.snap.app/Urbana/event/28626"
     },
     {
-      "id": "u4-central-dd0efe2a7b17d58b40",
+      "id": "u4-central-5bd79855fcd86dd5a6",
       "title": "Basketball G V Vs Centennial",
       "date": "2027-01-15",
       "schools": [
@@ -14855,7 +14855,7 @@
       "location": "Centennial"
     },
     {
-      "id": "u4-ipa-44b0687be90ac738e7",
+      "id": "u4-ipa-7a0770dbf670aad845",
       "title": "Boys BB Practice",
       "date": "2027-01-15",
       "schools": [
@@ -14913,7 +14913,7 @@
       "sourceUrl": "https://schools.snap.app/Urbana/event/28785"
     },
     {
-      "id": "u4-central-e6388a83f911931c0b",
+      "id": "u4-central-cb5814069a2309376a",
       "title": "Basketball B V Vs Centennial",
       "date": "2027-01-15",
       "schools": [
@@ -14956,7 +14956,7 @@
       "allDay": true
     },
     {
-      "id": "u4-central-ef5fd084468bcbf11f",
+      "id": "u4-central-1400569202b59f8093",
       "title": "Wrestling B V Vs Mahomet - Marty Williams Invitational",
       "date": "2027-01-16",
       "schools": [
@@ -15043,7 +15043,7 @@
       "sourceUrl": "https://schools.snap.app/Urbana/event/28310"
     },
     {
-      "id": "u4-central-f5c7475e07b72ff094",
+      "id": "u4-central-e4b4adb0a914bd75e2",
       "title": "Swimming And Diving B V Vs Hinsdale Diving Invitational - Red Devil Invitational",
       "date": "2027-01-16",
       "schools": [
@@ -15101,7 +15101,7 @@
       "sourceUrl": "https://schools.snap.app/Urbana/event/28352"
     },
     {
-      "id": "u4-central-fba984c49e362630e5",
+      "id": "u4-central-4c49db5918046591a8",
       "title": "Swimming And Diving B V Vs Carl Sandburg Invitational-swimming",
       "date": "2027-01-16",
       "schools": [
@@ -15334,7 +15334,7 @@
       "allDay": true
     },
     {
-      "id": "u4-central-b8a017abd906bccd6e",
+      "id": "u4-central-b7c822d9f91554aab1",
       "title": "Basketball G V Vs Mt. Zion - **",
       "date": "2027-01-18",
       "schools": [
@@ -15369,7 +15369,7 @@
       "allDay": true
     },
     {
-      "id": "u4-barkstall-63909a63cbc2985a51",
+      "id": "u4-barkstall-16da912fc12b0f56fc",
       "title": "MLK Day - NO SCHOOL",
       "date": "2027-01-18",
       "schools": [
@@ -15382,7 +15382,7 @@
       "allDay": true
     },
     {
-      "id": "u4-howard-b8e6fa594bb64b8081",
+      "id": "u4-howard-135608c9fb3e69e1d0",
       "title": "MLK Day - No Student Attendance",
       "date": "2027-01-18",
       "schools": [
@@ -15395,7 +15395,7 @@
       "allDay": true
     },
     {
-      "id": "u4-district-df6d177a52bc9eda49",
+      "id": "u4-district-dec8c9e30706e9a67c",
       "title": "MLK Jr. Day",
       "date": "2027-01-18",
       "schools": [
@@ -15425,7 +15425,7 @@
       "allDay": true
     },
     {
-      "id": "u4-robeson-27d98e21926ff70cda",
+      "id": "u4-robeson-210a9497af19aa405e",
       "title": "MLK Jr. Day (No School)",
       "date": "2027-01-18",
       "schools": [
@@ -15518,7 +15518,7 @@
       "source": "CDL 2026–27 Calendar"
     },
     {
-      "id": "u4-stm-1f5d28c9b38bb813e9",
+      "id": "u4-stm-7d346341ba80bcb92c",
       "title": "Martin Luther King Day - No School",
       "date": "2027-01-18",
       "schools": [
@@ -15531,7 +15531,7 @@
       "allDay": true
     },
     {
-      "id": "u4-garden-e381c0c08d9ecec7f1",
+      "id": "u4-garden-c9b3d7c24baac595c2",
       "title": "Martin Luther King Jr. Birthday - No School",
       "date": "2027-01-18",
       "schools": [
@@ -15544,7 +15544,7 @@
       "allDay": true
     },
     {
-      "id": "u4-westview-5dbc38158bf5ee0515",
+      "id": "u4-westview-b0e01608b8277baf1e",
       "title": "Martin Luther King Jr. Day - No School",
       "date": "2027-01-18",
       "schools": [
@@ -15570,7 +15570,7 @@
       "allDay": true
     },
     {
-      "id": "u4-centennial-bdfa925418a6912b28",
+      "id": "u4-centennial-cbb8caab5807b1a073",
       "title": "NO SCHOOL",
       "date": "2027-01-18",
       "schools": [
@@ -15609,7 +15609,7 @@
       "allDay": true
     },
     {
-      "id": "u4-bottenfield-d42c43aec5dec7a050",
+      "id": "u4-bottenfield-f5dc1128d038e82c1b",
       "title": "No School- MLK Jr. Day",
       "date": "2027-01-18",
       "schools": [
@@ -15622,7 +15622,7 @@
       "allDay": true
     },
     {
-      "id": "u4-franklin-5f6a8e5eefb62514e4",
+      "id": "u4-franklin-844888b9159372ea9f",
       "title": "No School- MLK Jr. Day",
       "date": "2027-01-18",
       "schools": [
@@ -15648,7 +15648,7 @@
       "allDay": true
     },
     {
-      "id": "u4-cecc-af904e2f9e0fc5cff5",
+      "id": "u4-cecc-25c64270bffd152bb4",
       "title": "No School: MLK Day",
       "date": "2027-01-18",
       "schools": [
@@ -15661,7 +15661,7 @@
       "allDay": true
     },
     {
-      "id": "u4-jefferson-0a5b74209d4a49820a",
+      "id": "u4-jefferson-de166852ff66e14f2b",
       "title": "SchooLinks (ELA)",
       "date": "2027-01-18",
       "schools": [
@@ -15749,7 +15749,7 @@
       "end": "17:30"
     },
     {
-      "id": "u4-garden-932f59ae3df12c6eff",
+      "id": "u4-garden-3d26133261534f7aac",
       "title": "Boys Basketball Practice",
       "date": "2027-01-18",
       "schools": [
@@ -15791,7 +15791,7 @@
       "sourceUrl": "https://schools.snap.app/Uni/event/5029"
     },
     {
-      "id": "u4-ipa-09f984d58b2e39ab23",
+      "id": "u4-ipa-43fc38c03676daabc2",
       "title": "Boys BB Practice",
       "date": "2027-01-18",
       "schools": [
@@ -15831,7 +15831,7 @@
       "allDay": true
     },
     {
-      "id": "u4-stm-dc866d687d8a173da7",
+      "id": "u4-stm-0749180f8e57349251",
       "title": "Green Bell 1",
       "date": "2027-01-19",
       "schools": [
@@ -16066,7 +16066,7 @@
       "location": "Uni 218"
     },
     {
-      "id": "u4-howard-b9764245efa35ef01f",
+      "id": "u4-howard-491b213c50e7aadfd6",
       "title": "3rd grade Hopes and Dreams Calls",
       "date": "2027-01-19",
       "schools": [
@@ -16080,7 +16080,7 @@
       "end": "12:15"
     },
     {
-      "id": "u4-robeson-ddc11ad47680f0fc4b",
+      "id": "u4-robeson-06c60f842a1824e5e0",
       "title": "Beginner Chess Club",
       "date": "2027-01-19",
       "schools": [
@@ -16094,7 +16094,7 @@
       "end": "15:30"
     },
     {
-      "id": "u4-robeson-dbff1af6f2cadc5e8b",
+      "id": "u4-robeson-738653558b1ac9d265",
       "title": "Spanish Club Intermediate group",
       "date": "2027-01-19",
       "schools": [
@@ -16212,7 +16212,7 @@
       "end": "18:00"
     },
     {
-      "id": "u4-central-e560ba8b2110812d44",
+      "id": "u4-central-184ecf9d9232b344d5",
       "title": "Swimming And Diving B V Vs Bloomington And Mahomet",
       "date": "2027-01-19",
       "schools": [
@@ -16227,7 +16227,7 @@
       "location": "Bloomington"
     },
     {
-      "id": "u4-garden-3d1ab02537866959de",
+      "id": "u4-garden-9c637e5eb1767c83a3",
       "title": "Boys Basketball Practice",
       "date": "2027-01-19",
       "schools": [
@@ -16370,7 +16370,7 @@
       "end": "19:30"
     },
     {
-      "id": "u4-robeson-540aa2b5ca52688ad0",
+      "id": "u4-robeson-2bd5fcca9874fc1c77",
       "title": "PTA Meeting * in cafeteria",
       "date": "2027-01-19",
       "schools": [
@@ -16399,7 +16399,7 @@
       "location": "Charger Library"
     },
     {
-      "id": "u4-centennial-a9348b7986ddb98082",
+      "id": "u4-centennial-8450ae91e8924e2737",
       "title": "PTSA Meeting (virtual)",
       "date": "2027-01-19",
       "schools": [
@@ -16470,7 +16470,7 @@
       "allDay": true
     },
     {
-      "id": "u4-central-c9859896f464206d00",
+      "id": "u4-central-9b2217b84b40b97663",
       "title": "Basketball B V Vs Salem Invitational Tournament - Salem Invitational Tournament",
       "date": "2027-01-20",
       "schools": [
@@ -16484,7 +16484,7 @@
       "location": "Salem Invitational Tournament"
     },
     {
-      "id": "u4-busey-0391ef3360b17baf57",
+      "id": "u4-busey-474445f6dd47778070",
       "title": "CB Bobcat Spirit Day",
       "date": "2027-01-20",
       "schools": [
@@ -16497,7 +16497,7 @@
       "allDay": true
     },
     {
-      "id": "u4-stm-3d993945101a8ddde3",
+      "id": "u4-stm-b3c9c99eaf635a8de9",
       "title": "Gold Bell 1",
       "date": "2027-01-20",
       "schools": [
@@ -16510,7 +16510,7 @@
       "allDay": true
     },
     {
-      "id": "u4-stm-e3b51163600674aa4a",
+      "id": "u4-stm-1a4493eadca9e2d17e",
       "title": "March For Life Washington, D.C. Trip",
       "date": "2027-01-20",
       "schools": [
@@ -16581,7 +16581,7 @@
       "location": "Main Library"
     },
     {
-      "id": "u4-howard-b89ff2b9c31f9999b3",
+      "id": "u4-howard-c2fcddf3794d2e51d8",
       "title": "Thrive in Conference Room",
       "date": "2027-01-20",
       "schools": [
@@ -16625,7 +16625,7 @@
       "location": "FriendShop Bookstore"
     },
     {
-      "id": "u4-jefferson-aadfa8cabff6069c2f",
+      "id": "u4-jefferson-1624e07383e4318910",
       "title": "D & D Club",
       "date": "2027-01-20",
       "schools": [
@@ -16640,7 +16640,7 @@
       "location": "Library"
     },
     {
-      "id": "u4-robeson-dd7454604d39c1c1a4",
+      "id": "u4-robeson-f58ed629bc2dffce89",
       "title": "Spanish Club Beginners group",
       "date": "2027-01-20",
       "schools": [
@@ -16786,7 +16786,7 @@
       "location": "Jefferson Middle School"
     },
     {
-      "id": "u4-garden-12e9ce4d09c967953d",
+      "id": "u4-garden-917c540ce5964fdb2b",
       "title": "Boys Basketball Practice",
       "date": "2027-01-20",
       "schools": [
@@ -16873,7 +16873,7 @@
       "sourceUrl": "https://schools.snap.app/Uni/event/4574"
     },
     {
-      "id": "u4-ipa-da8ee38a960b69e08c",
+      "id": "u4-ipa-d83a5d76900efacf32",
       "title": "Boys BB Practice",
       "date": "2027-01-20",
       "schools": [
@@ -16887,7 +16887,7 @@
       "end": "19:30"
     },
     {
-      "id": "u4-jefferson-67233cc48bb5c7477e",
+      "id": "u4-jefferson-b72f95958ec62c6d6b",
       "title": "PTSA Meeting",
       "date": "2027-01-20",
       "schools": [
@@ -16929,7 +16929,7 @@
       "allDay": true
     },
     {
-      "id": "u4-central-68aaff3373452e6ea5",
+      "id": "u4-central-77d40d29d3f9e917b7",
       "title": "Basketball B V Vs Salem Invitational Tournament",
       "date": "2027-01-21",
       "schools": [
@@ -16956,7 +16956,7 @@
       "allDay": true
     },
     {
-      "id": "u4-stm-468f919f1eceb3693d",
+      "id": "u4-stm-76d214e7bf14b2fa92",
       "title": "Green Bell 1",
       "date": "2027-01-21",
       "schools": [
@@ -16969,7 +16969,7 @@
       "allDay": true
     },
     {
-      "id": "u4-cecc-47fedc705c651b9a83",
+      "id": "u4-cecc-7267c72346d3b353ff",
       "title": "Picture Retake Day",
       "date": "2027-01-21",
       "schools": [
@@ -17204,7 +17204,7 @@
       "sourceUrl": "https://schools.snap.app/Urbana/event/28539"
     },
     {
-      "id": "u4-garden-8819e6828da63e651c",
+      "id": "u4-garden-f30e169126a6008799",
       "title": "Boys Basketball Practice",
       "date": "2027-01-21",
       "schools": [
@@ -17218,7 +17218,7 @@
       "end": "19:00"
     },
     {
-      "id": "u4-garden-0b8df568e7c04d101e",
+      "id": "u4-garden-cec4b9f67e60a38cee",
       "title": "GH Science Night",
       "date": "2027-01-21",
       "schools": [
@@ -17262,7 +17262,7 @@
       "location": "Hope Academy"
     },
     {
-      "id": "u4-central-ae9808b4b102d5322e",
+      "id": "u4-central-a9e4ba8f58f59724f2",
       "title": "Wrestling B V Vs Mahomet",
       "date": "2027-01-21",
       "schools": [
@@ -17435,7 +17435,7 @@
       "sourceUrl": "https://schools.snap.app/Urbana/event/28814"
     },
     {
-      "id": "u4-central-b4b3a35b55432b55e4",
+      "id": "u4-central-fd2b61c672e0892319",
       "title": "Basketball B V Vs Salem Invitational Tournament",
       "date": "2027-01-22",
       "schools": [
@@ -17449,7 +17449,7 @@
       "location": "Salem Invitational Tournament"
     },
     {
-      "id": "u4-stm-8beee399a002a008b5",
+      "id": "u4-stm-8b9ed89b9e10ff7f9f",
       "title": "Gold Bell 1",
       "date": "2027-01-22",
       "schools": [
@@ -17475,7 +17475,7 @@
       "allDay": true
     },
     {
-      "id": "u4-busey-6f220850b622ce1cc6",
+      "id": "u4-busey-4003e69e2872780e30",
       "title": "University/College Color or Shirt Day",
       "date": "2027-01-22",
       "schools": [
@@ -17518,7 +17518,7 @@
       "sourceUrl": "https://schools.snap.app/Urbana/event/28908"
     },
     {
-      "id": "u4-central-ce53be1152c0be516e",
+      "id": "u4-central-222649c0625504d25e",
       "title": "Basketball G V Vs Mt Zion - @ Millikin",
       "date": "2027-01-22",
       "schools": [
@@ -17563,7 +17563,7 @@
       "location": "FriendShop Bookstore"
     },
     {
-      "id": "u4-howard-6010a5cf7e12094497",
+      "id": "u4-howard-9462ff3b353e71c018",
       "title": "2nd Grade Hopes and Dreams Calls",
       "date": "2027-01-22",
       "schools": [
@@ -17667,7 +17667,7 @@
       "registrationStatus": "open"
     },
     {
-      "id": "u4-central-0c1225b348864ea3c2",
+      "id": "u4-central-38401f231184797019",
       "title": "Cheerleaders G V Vs Grayslake Central",
       "date": "2027-01-22",
       "schools": [
@@ -17682,7 +17682,7 @@
       "location": "Grayslake Central"
     },
     {
-      "id": "u4-garden-363c56f451beaf77fb",
+      "id": "u4-garden-0cda0467f7e1a5b70d",
       "title": "Boys Basketball Practice",
       "date": "2027-01-22",
       "schools": [
@@ -17711,7 +17711,7 @@
       "location": "Main Library"
     },
     {
-      "id": "u4-central-0fed3a092b1b80f7a3",
+      "id": "u4-central-11940324429e192261",
       "title": "Basketball G Jv Vs Mt Zion - @ Millikin",
       "date": "2027-01-22",
       "schools": [
@@ -17726,7 +17726,7 @@
       "location": "Mt Zion"
     },
     {
-      "id": "u4-ipa-3e374e8723d10205af",
+      "id": "u4-ipa-d8e11d5cfb3248729b",
       "title": "Boys BB Practice",
       "date": "2027-01-22",
       "schools": [
@@ -17798,7 +17798,7 @@
       "end": "20:00"
     },
     {
-      "id": "u4-centennial-1e85f67fec311c7028",
+      "id": "u4-centennial-3a93e792f2c94a0b1b",
       "title": "St. Jude Shootout (SET-UP ONLY)",
       "date": "2027-01-22",
       "schools": [
@@ -17813,7 +17813,7 @@
       "location": "North Gym"
     },
     {
-      "id": "u4-central-b160070fff7a278fe1",
+      "id": "u4-central-5b95adbfb975cdb39a",
       "title": "Basketball B F Vs Bloomington Invitational",
       "date": "2027-01-23",
       "schools": [
@@ -17827,7 +17827,7 @@
       "location": "Bloomington Invitational"
     },
     {
-      "id": "u4-central-da789385f974be3aa7",
+      "id": "u4-central-4a95b24fb2f1d01fdc",
       "title": "Basketball B V Vs Salem Invitational Tournament",
       "date": "2027-01-23",
       "schools": [
@@ -17840,7 +17840,7 @@
       "allDay": true
     },
     {
-      "id": "u4-central-7914f8f7affcd57610",
+      "id": "u4-central-db21194c86d7b9f3d3",
       "title": "Comp Dance G V Vs Sectionals",
       "date": "2027-01-23",
       "schools": [
@@ -18129,7 +18129,7 @@
       "location": "The Urbana Free Library"
     },
     {
-      "id": "u4-central-62bde9fa688aab8990",
+      "id": "u4-central-3456a319207f0c265f",
       "title": "Basketball B F Vs Bloomington Invitational",
       "date": "2027-01-25",
       "schools": [
@@ -18143,7 +18143,7 @@
       "location": "Bloomington Invitational"
     },
     {
-      "id": "u4-garden-32f73c2aed980f7263",
+      "id": "u4-garden-06cc0867f49fda7b01",
       "title": "IEP",
       "date": "2027-01-25",
       "schools": [
@@ -18156,7 +18156,7 @@
       "allDay": true
     },
     {
-      "id": "u4-stm-8c7552719741f2bddb",
+      "id": "u4-stm-666460fa21b0849c2c",
       "title": "Maroon Bell 3 Late Start",
       "date": "2027-01-25",
       "schools": [
@@ -18288,7 +18288,7 @@
       "location": "Uni 218"
     },
     {
-      "id": "u4-jefferson-8615ef48e4267b2e7a",
+      "id": "u4-jefferson-efd802a7372aabca73",
       "title": "Department Collaboration Meeting",
       "date": "2027-01-25",
       "schools": [
@@ -18422,7 +18422,7 @@
       "location": "Away - URBANA MIDDLE SCHOOL"
     },
     {
-      "id": "u4-franklin-67595d8787963db5cb",
+      "id": "u4-franklin-e0b48f07e1efee2b53",
       "title": "Knights VB-MS Girls @ Urbana Middle School (Game)",
       "date": "2027-01-25",
       "schools": [
@@ -18452,7 +18452,7 @@
       "location": "The Urbana Free Library"
     },
     {
-      "id": "u4-garden-a60dc5136697e801d5",
+      "id": "u4-garden-a3bed8ff8662907bb3",
       "title": "Boys Basketball Practice",
       "date": "2027-01-25",
       "schools": [
@@ -18480,7 +18480,7 @@
       "sourceUrl": "https://schools.snap.app/Urbana/event/28992"
     },
     {
-      "id": "u4-district-ab5be2e7c946727b18",
+      "id": "u4-district-77130e297b28d62379",
       "title": "Board of Education Regular Meeting",
       "date": "2027-01-25",
       "schools": [
@@ -18555,7 +18555,7 @@
       "sourceUrl": "https://schools.snap.app/Uni/event/5049"
     },
     {
-      "id": "u4-ipa-5606c259749b105898",
+      "id": "u4-ipa-f27123680763011783",
       "title": "Boys BB Practice",
       "date": "2027-01-25",
       "schools": [
@@ -18613,7 +18613,7 @@
       "location": "Band Room"
     },
     {
-      "id": "u4-stm-5cae3e879c8ca07dff",
+      "id": "u4-stm-c3604deeb0c0b29351",
       "title": "Green Bell 1",
       "date": "2027-01-26",
       "schools": [
@@ -18626,7 +18626,7 @@
       "allDay": true
     },
     {
-      "id": "u4-garden-f065f67a179a91be2e",
+      "id": "u4-garden-9baa80551a129bec52",
       "title": "Impedance Screenings",
       "date": "2027-01-26",
       "schools": [
@@ -18729,7 +18729,7 @@
       "location": "Uni 218"
     },
     {
-      "id": "u4-howard-871aa6dda412b32b11",
+      "id": "u4-howard-c52967f39b548d9748",
       "title": "3rd grade Hopes and Dreams Calls",
       "date": "2027-01-26",
       "schools": [
@@ -18743,7 +18743,7 @@
       "end": "12:15"
     },
     {
-      "id": "u4-robeson-c32b9b883c85cfc4b8",
+      "id": "u4-robeson-7294d1bff44babee0f",
       "title": "Beginner Chess Club",
       "date": "2027-01-26",
       "schools": [
@@ -18757,7 +18757,7 @@
       "end": "15:30"
     },
     {
-      "id": "u4-garden-9f4b2e517be53cc6ee",
+      "id": "u4-garden-be3bc55664e0c09d03",
       "title": "Building Council",
       "date": "2027-01-26",
       "schools": [
@@ -18771,7 +18771,7 @@
       "end": "15:45"
     },
     {
-      "id": "u4-robeson-48b57b7677cbbeccf7",
+      "id": "u4-robeson-35e9df40d0a61529ec",
       "title": "Spanish Club Intermediate group",
       "date": "2027-01-26",
       "schools": [
@@ -18932,7 +18932,7 @@
       "sourceUrl": "https://schools.snap.app/Urbana/event/28543"
     },
     {
-      "id": "u4-central-36407013e8fe6c46bd",
+      "id": "u4-central-308e3c891f1a2b1875",
       "title": "Swimming And Diving B V Vs Twin City - Centennial Host",
       "date": "2027-01-26",
       "schools": [
@@ -18961,7 +18961,7 @@
       "end": "18:00"
     },
     {
-      "id": "u4-garden-7f9359fb83c9566501",
+      "id": "u4-garden-f459fbbe4da80f4602",
       "title": "Boys Basketball Practice",
       "date": "2027-01-26",
       "schools": [
@@ -19032,7 +19032,7 @@
       "sourceUrl": "https://schools.snap.app/Urbana/event/28391"
     },
     {
-      "id": "u4-central-c6d346657227b826df",
+      "id": "u4-central-e289fa5d08337a84bf",
       "title": "Basketball B S Vs Decatur Macarthur",
       "date": "2027-01-26",
       "schools": [
@@ -19047,7 +19047,7 @@
       "location": "Decatur Macarthur"
     },
     {
-      "id": "u4-barkstall-95142af5f632abf3a3",
+      "id": "u4-barkstall-d0903308a0c85237d5",
       "title": "STREAM Night 5:30-7:30",
       "date": "2027-01-26",
       "schools": [
@@ -19089,7 +19089,7 @@
       "end": "20:00"
     },
     {
-      "id": "u4-ipa-7c04233cb68c3b7f46",
+      "id": "u4-ipa-f0e123981cc05382b4",
       "title": "Boys BB Practice",
       "date": "2027-01-26",
       "schools": [
@@ -19145,7 +19145,7 @@
       "end": "19:30"
     },
     {
-      "id": "u4-central-a7ffdb7acf5d0e5fab",
+      "id": "u4-central-c9efd22435fa786246",
       "title": "Basketball B V Vs Decatur Macarthur",
       "date": "2027-01-26",
       "schools": [
@@ -19160,7 +19160,7 @@
       "location": "Decatur Macarthur"
     },
     {
-      "id": "u4-central-5bf50a9821443df9be",
+      "id": "u4-central-a73ce662547d83837a",
       "title": "Basketball B F Vs Bloomington Invitational",
       "date": "2027-01-27",
       "schools": [
@@ -19174,7 +19174,7 @@
       "location": "Bloomington Invitational"
     },
     {
-      "id": "u4-busey-b1050ebd9e36ee37fa",
+      "id": "u4-busey-6df3e7bc03b5be02c4",
       "title": "CB Bobcat Spirit Day",
       "date": "2027-01-27",
       "schools": [
@@ -19187,7 +19187,7 @@
       "allDay": true
     },
     {
-      "id": "u4-stm-383aa932f23af3ef75",
+      "id": "u4-stm-dbfe0105584c67c747",
       "title": "Gold Bell 1",
       "date": "2027-01-27",
       "schools": [
@@ -19214,7 +19214,7 @@
       "endDate": "2027-01-30"
     },
     {
-      "id": "u4-central-c7d6abd5a3d1057709",
+      "id": "u4-central-3e47fa48b325c34d48",
       "title": "Illinois Music  Education Conference @ Peoria",
       "date": "2027-01-27",
       "schools": [
@@ -19244,7 +19244,7 @@
       "location": "Main Library"
     },
     {
-      "id": "u4-howard-a4820ac94ed3315654",
+      "id": "u4-howard-6452c9ae4448e29d4d",
       "title": "Thrive in Conference Room",
       "date": "2027-01-27",
       "schools": [
@@ -19303,7 +19303,7 @@
       "location": "FriendShop Bookstore"
     },
     {
-      "id": "u4-jefferson-d33c30e416f6cb6659",
+      "id": "u4-jefferson-9f9b7a479cf75c6162",
       "title": "Art Club",
       "date": "2027-01-27",
       "schools": [
@@ -19318,7 +19318,7 @@
       "location": "Art Room"
     },
     {
-      "id": "u4-robeson-fb4e76d55dd35a7edd",
+      "id": "u4-robeson-b208533c29501ccf27",
       "title": "Spanish Club Beginners group",
       "date": "2027-01-27",
       "schools": [
@@ -19419,7 +19419,7 @@
       "end": "18:00"
     },
     {
-      "id": "u4-garden-43068a5b5506fc73b8",
+      "id": "u4-garden-350f9fb1b460070f1f",
       "title": "Boys Basketball Practice",
       "date": "2027-01-27",
       "schools": [
@@ -19449,7 +19449,7 @@
       "location": "HOME - Franklin Steam Academy"
     },
     {
-      "id": "u4-franklin-b8a2cf6ae9862e66d0",
+      "id": "u4-franklin-9758ab9857b07af2a3",
       "title": "Knights VB-MS Girls - VS Edison Middle School (Game)",
       "date": "2027-01-27",
       "schools": [
@@ -19493,7 +19493,7 @@
       "sourceUrl": "https://schools.snap.app/Uni/event/4898"
     },
     {
-      "id": "u4-ipa-10723a4253dc4933e1",
+      "id": "u4-ipa-68a9b6f9f69155a855",
       "title": "Boys BB Practice",
       "date": "2027-01-27",
       "schools": [
@@ -19507,7 +19507,7 @@
       "end": "19:30"
     },
     {
-      "id": "u4-robeson-7b916e3b3fff852d63",
+      "id": "u4-robeson-1194700a36c03827be",
       "title": "Girl Scouts",
       "date": "2027-01-27",
       "schools": [
@@ -19521,7 +19521,7 @@
       "end": "19:30"
     },
     {
-      "id": "u4-stm-bf149c1bbe7f9153d3",
+      "id": "u4-stm-72a0946e6e39bc153e",
       "title": "Green Bell 1",
       "date": "2027-01-28",
       "schools": [
@@ -19594,7 +19594,7 @@
       "location": "FriendShop Bookstore"
     },
     {
-      "id": "u4-garden-2bf7d6846565106c2d",
+      "id": "u4-garden-a204e1117db2610fbe",
       "title": "Steward Meeting with Admin",
       "date": "2027-01-28",
       "schools": [
@@ -19755,7 +19755,7 @@
       "location": "Jefferson Middle School"
     },
     {
-      "id": "u4-garden-2d244a14ca2fb2f4cf",
+      "id": "u4-garden-516d7f3241c1638e7f",
       "title": "Boys Basketball Practice",
       "date": "2027-01-28",
       "schools": [
@@ -19798,7 +19798,7 @@
       "end": "18:30"
     },
     {
-      "id": "u4-kenwood-6ab98880a6ed4fe68e",
+      "id": "u4-kenwood-7c6db42a54ebdad136",
       "title": "Talent Show",
       "date": "2027-01-28",
       "schools": [
@@ -19841,7 +19841,7 @@
       "end": "20:00"
     },
     {
-      "id": "u4-franklin-a40c7df1ef60777992",
+      "id": "u4-franklin-859f0b8c3af7847f73",
       "title": "Franklin PTA Meeting",
       "date": "2027-01-28",
       "schools": [
@@ -19870,7 +19870,7 @@
       "location": "Schlarman Academy"
     },
     {
-      "id": "u4-central-573a25f6962b5f297a",
+      "id": "u4-central-e550e9f7ef90f83731",
       "title": "Wrestling B V Vs St. Joseph-ogden",
       "date": "2027-01-28",
       "schools": [
@@ -19915,7 +19915,7 @@
       "location": "Auditorium"
     },
     {
-      "id": "u4-central-6c9dbdb45ca0b340d4",
+      "id": "u4-central-16d2598fff7d4d495f",
       "title": "Comp Dance G V Vs State",
       "date": "2027-01-29",
       "schools": [
@@ -19929,7 +19929,7 @@
       "location": "State"
     },
     {
-      "id": "u4-stm-8eb58965b09540b757",
+      "id": "u4-stm-d0bf77727deaa3e61f",
       "title": "Gold Bell 2 All School Adoration",
       "date": "2027-01-29",
       "schools": [
@@ -19942,7 +19942,7 @@
       "allDay": true
     },
     {
-      "id": "u4-busey-e2958a8ac575e471de",
+      "id": "u4-busey-fd861408ef8eb31c34",
       "title": "University/College Color or Shirt Day",
       "date": "2027-01-29",
       "schools": [
@@ -20000,7 +20000,7 @@
       "location": "FriendShop Bookstore"
     },
     {
-      "id": "u4-howard-3e46998f45b129ccf8",
+      "id": "u4-howard-c05d281acd356f884e",
       "title": "2nd Grade Hopes and Dreams Calls",
       "date": "2027-01-29",
       "schools": [
@@ -20087,7 +20087,7 @@
       "end": "18:00"
     },
     {
-      "id": "u4-central-9265e1d20ce33cd5b7",
+      "id": "u4-central-3125917569bc89c38e",
       "title": "Basketball B S Vs Manual",
       "date": "2027-01-29",
       "schools": [
@@ -20102,7 +20102,7 @@
       "location": "North Gym"
     },
     {
-      "id": "u4-central-13d395726210d505b5",
+      "id": "u4-central-41c914f72087c9d8b5",
       "title": "Basketball G Jv Vs Manual",
       "date": "2027-01-29",
       "schools": [
@@ -20117,7 +20117,7 @@
       "location": "Combes Gym"
     },
     {
-      "id": "u4-garden-c9c9b6f6a4afa5b365",
+      "id": "u4-garden-1f3c8dfb9f0714d951",
       "title": "Boys Basketball Practice",
       "date": "2027-01-29",
       "schools": [
@@ -20175,7 +20175,7 @@
       "location": "International Prep Academy"
     },
     {
-      "id": "u4-central-c6b900d7e38341e27a",
+      "id": "u4-central-6c0ad18bbd8a6c0828",
       "title": "Basketball G V Vs Manual",
       "date": "2027-01-29",
       "schools": [
@@ -20307,7 +20307,7 @@
       "location": "Auditorium"
     },
     {
-      "id": "u4-central-ef65ad95d41b0bb6ea",
+      "id": "u4-central-16544df07674787f5b",
       "title": "Basketball B V Vs Manual",
       "date": "2027-01-29",
       "schools": [
@@ -20322,7 +20322,7 @@
       "location": "Combes Gym"
     },
     {
-      "id": "u4-central-1b5d334f826063fcd7",
+      "id": "u4-central-b8e5e7654ad97868a4",
       "title": "Cheerleaders G V Vs Sectionals",
       "date": "2027-01-30",
       "schools": [
@@ -20336,7 +20336,7 @@
       "location": "Sectionals"
     },
     {
-      "id": "u4-central-dd5737b1e0754842c3",
+      "id": "u4-central-37519bdf553158446b",
       "title": "Comp Dance G V Vs State",
       "date": "2027-01-30",
       "schools": [
@@ -20350,7 +20350,7 @@
       "location": "State"
     },
     {
-      "id": "u4-central-e8b783f76e5e352733",
+      "id": "u4-central-7955aa78102c4e5ed8",
       "title": "Wrestling B Jv Vs Bloomington Invite",
       "date": "2027-01-30",
       "schools": [
@@ -20423,7 +20423,7 @@
       "end": "10:00"
     },
     {
-      "id": "u4-centennial-17ce35da5ec838472b",
+      "id": "u4-centennial-59471e289469ee66fe",
       "title": "Winter Dance Set Up-Tear Down",
       "date": "2027-01-30",
       "schools": [
@@ -20599,7 +20599,7 @@
       "location": "North Gym"
     },
     {
-      "id": "u4-stm-09e247038af9e550f2",
+      "id": "u4-stm-d98ebd92d5eba70c21",
       "title": "Catholic Schools Week",
       "date": "2027-01-31",
       "schools": [
@@ -20657,7 +20657,7 @@
       "allDay": true
     },
     {
-      "id": "u4-stm-d3ec18c574683ac9e3",
+      "id": "u4-stm-f70d291d18915a1218",
       "title": "Maroon Day",
       "date": "2027-02-01",
       "schools": [
@@ -20887,7 +20887,7 @@
       "sourceUrl": "https://schools.snap.app/Urbana/event/29000"
     },
     {
-      "id": "u4-central-766d78e7df5ed9257c",
+      "id": "u4-central-dbf295ebe987de9a19",
       "title": "Basketball B S Vs Urbana",
       "date": "2027-02-01",
       "schools": [
@@ -20902,7 +20902,7 @@
       "location": "Combes Gym"
     },
     {
-      "id": "u4-central-b4b660d027cd9b6ae4",
+      "id": "u4-central-b887ec3dfb11f08343",
       "title": "Basketball G Jv Vs Urbana",
       "date": "2027-02-01",
       "schools": [
@@ -20947,7 +20947,7 @@
       "location": "Jefferson Middle School"
     },
     {
-      "id": "u4-garden-e094fe04a8f3011e60",
+      "id": "u4-garden-81a8527fc1ac691b39",
       "title": "Boys Basketball Practice",
       "date": "2027-02-01",
       "schools": [
@@ -20990,7 +20990,7 @@
       "sourceUrl": "https://schools.snap.app/Urbana/event/28623"
     },
     {
-      "id": "u4-central-18dbc35085d0aedd8b",
+      "id": "u4-central-f4b8af3276aa5d9f2d",
       "title": "Basketball B F Vs Mattoon",
       "date": "2027-02-01",
       "schools": [
@@ -21019,7 +21019,7 @@
       "sourceUrl": "https://schools.snap.app/Urbana/event/28627"
     },
     {
-      "id": "u4-central-297b7bd8971e24307b",
+      "id": "u4-central-c20989abf1aa6a3726",
       "title": "Basketball G V Vs Urbana",
       "date": "2027-02-01",
       "schools": [
@@ -21077,7 +21077,7 @@
       "sourceUrl": "https://schools.snap.app/Urbana/event/29001"
     },
     {
-      "id": "u4-central-e658193104a1c8e62f",
+      "id": "u4-central-e81c61b80b56fdfb04",
       "title": "Basketball B V Vs Urbana",
       "date": "2027-02-01",
       "schools": [
@@ -21092,7 +21092,7 @@
       "location": "Combes Gym"
     },
     {
-      "id": "u4-stm-857488cdec133f4414",
+      "id": "u4-stm-6e6618e11d78c0c634",
       "title": "Green Bell 1",
       "date": "2027-02-02",
       "schools": [
@@ -21180,7 +21180,7 @@
       "location": "Uni 218"
     },
     {
-      "id": "u4-howard-a0aca01d433408d065",
+      "id": "u4-howard-af4e617ce6f6f126d7",
       "title": "3rd grade Hopes and Dreams Calls",
       "date": "2027-02-02",
       "schools": [
@@ -21194,7 +21194,7 @@
       "end": "12:15"
     },
     {
-      "id": "u4-robeson-86e15e5a0068ecb5e6",
+      "id": "u4-robeson-4748d0194a50eef917",
       "title": "Beginner Chess Club",
       "date": "2027-02-02",
       "schools": [
@@ -21208,7 +21208,7 @@
       "end": "15:30"
     },
     {
-      "id": "u4-robeson-07936f052143f73e45",
+      "id": "u4-robeson-70aaee3c90e580998c",
       "title": "Spanish Club Intermediate group",
       "date": "2027-02-02",
       "schools": [
@@ -21368,7 +21368,7 @@
       "sourceUrl": "https://schools.snap.app/Urbana/event/28636"
     },
     {
-      "id": "u4-garden-fe1b736049fe55b758",
+      "id": "u4-garden-1422fe44e8650c533a",
       "title": "Boys Basketball Practice",
       "date": "2027-02-02",
       "schools": [
@@ -21496,7 +21496,7 @@
       "sourceUrl": "https://schools.snap.app/Urbana/event/28781"
     },
     {
-      "id": "u4-busey-283b0ed145e2c51674",
+      "id": "u4-busey-a8609bc07b2ac2dd83",
       "title": "CB Bobcat Spirit Day",
       "date": "2027-02-03",
       "schools": [
@@ -21509,7 +21509,7 @@
       "allDay": true
     },
     {
-      "id": "u4-stm-c52133c9d9962dd504",
+      "id": "u4-stm-c4e73b11ed87fab128",
       "title": "Gold Bell 2 - All School Mass",
       "date": "2027-02-03",
       "schools": [
@@ -21537,7 +21537,7 @@
       "location": "Main Library"
     },
     {
-      "id": "u4-howard-bcafecf3a74f4a88f5",
+      "id": "u4-howard-ea06c8cc0528392221",
       "title": "Thrive in Conference Room",
       "date": "2027-02-03",
       "schools": [
@@ -21581,7 +21581,7 @@
       "location": "FriendShop Bookstore"
     },
     {
-      "id": "u4-jefferson-91555bd5f74d67609d",
+      "id": "u4-jefferson-689fffdb348ad6b929",
       "title": "D & D Club",
       "date": "2027-02-03",
       "schools": [
@@ -21596,7 +21596,7 @@
       "location": "Library"
     },
     {
-      "id": "u4-robeson-e8073ce8a9f6499b0a",
+      "id": "u4-robeson-0afbe1facb8e5c9e05",
       "title": "Spanish Club Beginners group",
       "date": "2027-02-03",
       "schools": [
@@ -21699,7 +21699,7 @@
       "location": "Jefferson Middle School"
     },
     {
-      "id": "u4-jefferson-81b25b3236fb3b4116",
+      "id": "u4-jefferson-c1c2227504251d22f0",
       "title": "VOLLEYBALL vs. Edison",
       "date": "2027-02-03",
       "schools": [
@@ -21727,7 +21727,7 @@
       "end": "18:00"
     },
     {
-      "id": "u4-garden-933b0a87fd37142b57",
+      "id": "u4-garden-8246727d747295930a",
       "title": "Boys Basketball Practice",
       "date": "2027-02-03",
       "schools": [
@@ -21770,7 +21770,7 @@
       "sourceUrl": "https://schools.snap.app/Urbana/event/28670"
     },
     {
-      "id": "u4-central-0b6f8137014b90e380",
+      "id": "u4-central-bd643ee6f568c5d376",
       "title": "Basketball G Jv Vs Decatur Macarthur",
       "date": "2027-02-03",
       "schools": [
@@ -21799,7 +21799,7 @@
       "end": "19:00"
     },
     {
-      "id": "u4-central-e2c4f7c14b911e47fd",
+      "id": "u4-central-5684896ec36c8163e5",
       "title": "Basketball G F Vs Mattoon - *",
       "date": "2027-02-03",
       "schools": [
@@ -21829,7 +21829,7 @@
       "location": "Westview Elementary"
     },
     {
-      "id": "u4-central-a99bbdd2582da7c57b",
+      "id": "u4-central-a11905d1777a621b0c",
       "title": "Basketball G V Vs Decatur Macarthur",
       "date": "2027-02-03",
       "schools": [
@@ -21857,7 +21857,7 @@
       "allDay": true
     },
     {
-      "id": "u4-stm-cf2be079e611ddf6a1",
+      "id": "u4-stm-7be746b81e2bd58f48",
       "title": "Green Bell 1",
       "date": "2027-02-04",
       "schools": [
@@ -22033,7 +22033,7 @@
       "location": "Douglass Branch Library"
     },
     {
-      "id": "u4-stratton-56b11e60737ac81729",
+      "id": "u4-stratton-881bfb3863e540d0aa",
       "title": "Open Table Night",
       "date": "2027-02-04",
       "schools": [
@@ -22135,7 +22135,7 @@
       "location": "Jefferson Middle School"
     },
     {
-      "id": "u4-jefferson-93fad78805c2ffeaa7",
+      "id": "u4-jefferson-7de5e93568d5bc2511",
       "title": "VOLLEYBALL vs. Urbana",
       "date": "2027-02-04",
       "schools": [
@@ -22149,7 +22149,7 @@
       "end": "17:30"
     },
     {
-      "id": "u4-garden-e0601608a3fbeba5ee",
+      "id": "u4-garden-95954a3f4c70d79c7d",
       "title": "Boys Basketball Practice",
       "date": "2027-02-04",
       "schools": [
@@ -22193,7 +22193,7 @@
       "location": "IPA gym"
     },
     {
-      "id": "u4-central-1cc7647e56694ad013",
+      "id": "u4-central-c7f131fa4cea886be0",
       "title": "Basketball B F Vs Bloomington",
       "date": "2027-02-04",
       "schools": [
@@ -22253,7 +22253,7 @@
       "location": "Main Library"
     },
     {
-      "id": "u4-central-1eedf863f3d22e2106",
+      "id": "u4-central-e04a640c00e5c1f1a9",
       "title": "Cheerleaders G V Vs State",
       "date": "2027-02-05",
       "schools": [
@@ -22267,7 +22267,7 @@
       "location": "State"
     },
     {
-      "id": "u4-stm-9e843000951e700abf",
+      "id": "u4-stm-1acdbc144f291714ec",
       "title": "Gold Bell 1",
       "date": "2027-02-05",
       "schools": [
@@ -22306,7 +22306,7 @@
       "allDay": true
     },
     {
-      "id": "u4-stm-0649c9b4e8b833a590",
+      "id": "u4-stm-64675f5598b9bc1788",
       "title": "Sophomore Retreat",
       "date": "2027-02-05",
       "schools": [
@@ -22320,7 +22320,7 @@
       "location": "Our Lady of the Lake Catholic Church, 501 W State St, Mahomet, IL 61853, USA"
     },
     {
-      "id": "u4-busey-bef6790af434f14012",
+      "id": "u4-busey-b5f61acee1226f7ea8",
       "title": "University/College Color or Shirt Day",
       "date": "2027-02-05",
       "schools": [
@@ -22363,7 +22363,7 @@
       "location": "FriendShop Bookstore"
     },
     {
-      "id": "u4-howard-1517cb4c59fb89b300",
+      "id": "u4-howard-58eaa4f3585d48b807",
       "title": "2nd Grade Hopes and Dreams Calls",
       "date": "2027-02-05",
       "schools": [
@@ -22453,7 +22453,7 @@
       "registrationStatus": "open"
     },
     {
-      "id": "u4-garden-18136d1f825830eac4",
+      "id": "u4-garden-df1a06542841fc8514",
       "title": "Boys Basketball Practice",
       "date": "2027-02-05",
       "schools": [
@@ -22510,7 +22510,7 @@
       "sourceUrl": "https://schools.snap.app/Urbana/event/28643"
     },
     {
-      "id": "u4-central-5c50df9c9d58c321b8",
+      "id": "u4-central-013fd6eded1ab6ee6e",
       "title": "Basketball B S Vs Danville",
       "date": "2027-02-05",
       "schools": [
@@ -22525,7 +22525,7 @@
       "location": "Danville"
     },
     {
-      "id": "u4-central-8aa0c8f0ca51ad86d7",
+      "id": "u4-central-e5a0c3770e79a3855a",
       "title": "Basketball G V Vs Danville",
       "date": "2027-02-05",
       "schools": [
@@ -22540,7 +22540,7 @@
       "location": "Danville"
     },
     {
-      "id": "u4-central-0f1b7f29feab7b3138",
+      "id": "u4-central-1721a5ffddf7ea86d9",
       "title": "Swimming And Diving B V Vs Big 12 Diving",
       "date": "2027-02-05",
       "schools": [
@@ -22641,7 +22641,7 @@
       "sourceUrl": "https://schools.snap.app/Urbana/event/28784"
     },
     {
-      "id": "u4-central-11b40b4eea904ff470",
+      "id": "u4-central-3d9b7ff077551697e9",
       "title": "Basketball B V Vs Danville",
       "date": "2027-02-05",
       "schools": [
@@ -22656,7 +22656,7 @@
       "location": "Danville"
     },
     {
-      "id": "u4-central-84af37fc070c78dbb1",
+      "id": "u4-central-4aac9de88bc42333f0",
       "title": "Basketball G Jv Vs Danville",
       "date": "2027-02-05",
       "schools": [
@@ -22817,7 +22817,7 @@
       "allDay": true
     },
     {
-      "id": "u4-central-35d870c6440799a2ba",
+      "id": "u4-central-40b6efc128f4ab3a4a",
       "title": "Cheerleaders G V Vs State",
       "date": "2027-02-06",
       "schools": [
@@ -22987,7 +22987,7 @@
       "location": "Main Library"
     },
     {
-      "id": "u4-central-530c2e698afd86dcaf",
+      "id": "u4-central-80c35ab9c0d1d4ad11",
       "title": "Swimming And Diving B V Vs Big 12",
       "date": "2027-02-06",
       "schools": [
@@ -23104,7 +23104,7 @@
       "location": "The Urbana Free Library"
     },
     {
-      "id": "u4-stm-8b4c1914a5b2e927ae",
+      "id": "u4-stm-f943e3c4ed285a9731",
       "title": "St. Thomas More’s Birthday",
       "date": "2027-02-07",
       "schools": [
@@ -23160,7 +23160,7 @@
       "allDay": true
     },
     {
-      "id": "u4-stm-b63625ae1390af2101",
+      "id": "u4-stm-8b2aede31ce7e9904e",
       "title": "Maroon Day",
       "date": "2027-02-08",
       "schools": [
@@ -23173,7 +23173,7 @@
       "allDay": true
     },
     {
-      "id": "u4-centennial-19f7df137bbd3a967a",
+      "id": "u4-centennial-4e4950742b64136f3d",
       "title": "NAAPID",
       "date": "2027-02-08",
       "schools": [
@@ -23186,7 +23186,7 @@
       "allDay": true
     },
     {
-      "id": "u4-franklin-8be85b14cef2dae92d",
+      "id": "u4-franklin-1ecb8e3e1e67c932f5",
       "title": "NAAPID- National African American Parent Involvement Day",
       "date": "2027-02-08",
       "schools": [
@@ -23274,7 +23274,7 @@
       "location": "Uni 218"
     },
     {
-      "id": "u4-jefferson-7f765f4acad5b23ab4",
+      "id": "u4-jefferson-a4fab6069a6405a383",
       "title": "Faculty Meeting",
       "date": "2027-02-08",
       "schools": [
@@ -23405,7 +23405,7 @@
       "end": "17:30"
     },
     {
-      "id": "u4-garden-9d728b7bfe41182265",
+      "id": "u4-garden-d84da09d968f1edb92",
       "title": "Boys Basketball Practice",
       "date": "2027-02-08",
       "schools": [
@@ -23476,7 +23476,7 @@
       "sourceUrl": "https://schools.snap.app/Urbana/event/28941"
     },
     {
-      "id": "u4-district-fecfaa0c1207070270",
+      "id": "u4-district-b48e40d47cb2946300",
       "title": "Board of Education Regular Meeting",
       "date": "2027-02-08",
       "schools": [
@@ -23537,7 +23537,7 @@
       "end": "20:00"
     },
     {
-      "id": "u4-stm-36929bc9120c95ceda",
+      "id": "u4-stm-8486a476a46bc3fd04",
       "title": "Green Bell 1",
       "date": "2027-02-09",
       "schools": [
@@ -23652,7 +23652,7 @@
       "location": "Uni 218"
     },
     {
-      "id": "u4-howard-e38495eaf5342cf510",
+      "id": "u4-howard-918857aca6d87811b1",
       "title": "3rd grade Hopes and Dreams Calls",
       "date": "2027-02-09",
       "schools": [
@@ -23666,7 +23666,7 @@
       "end": "12:15"
     },
     {
-      "id": "u4-robeson-349319c0b357ac7ac6",
+      "id": "u4-robeson-4f509fc8c3bd89975c",
       "title": "Spanish Club Intermediate group",
       "date": "2027-02-09",
       "schools": [
@@ -23800,7 +23800,7 @@
       "location": "Garden Hills Academy"
     },
     {
-      "id": "u4-jefferson-657ecf5c2353d1a82d",
+      "id": "u4-jefferson-c6457b7a7ece0f3ed2",
       "title": "VOLLEYBALL @ Garden Hills",
       "date": "2027-02-09",
       "schools": [
@@ -23814,7 +23814,7 @@
       "end": "17:30"
     },
     {
-      "id": "u4-central-f5a2325676c5044922",
+      "id": "u4-central-5c00046b54f543cc50",
       "title": "Basketball B S Vs Peoria High School",
       "date": "2027-02-09",
       "schools": [
@@ -23829,7 +23829,7 @@
       "location": "Peoria High School"
     },
     {
-      "id": "u4-central-eaad7f0d3db8ca7243",
+      "id": "u4-central-bf6b30095efb1c43f1",
       "title": "Basketball G V Vs Peoria High School",
       "date": "2027-02-09",
       "schools": [
@@ -23844,7 +23844,7 @@
       "location": "Peoria High School"
     },
     {
-      "id": "u4-garden-3d76e3a85bc206d76f",
+      "id": "u4-garden-eb1ca036f2c4044a04",
       "title": "Boys Basketball Practice",
       "date": "2027-02-09",
       "schools": [
@@ -23973,7 +23973,7 @@
       "location": "Kenwood Library"
     },
     {
-      "id": "u4-central-d3fba0dc55695899e7",
+      "id": "u4-central-23f84b9a7d4ce82b47",
       "title": "Basketball B V Vs Peoria High School",
       "date": "2027-02-09",
       "schools": [
@@ -23988,7 +23988,7 @@
       "location": "Peoria High School"
     },
     {
-      "id": "u4-central-fcd70b716cdf786503",
+      "id": "u4-central-0c7d0ce85df2979b89",
       "title": "Basketball G Jv Vs Peoria High School",
       "date": "2027-02-09",
       "schools": [
@@ -24073,7 +24073,7 @@
       "allDay": true
     },
     {
-      "id": "u4-busey-b2e7bdac8551be99cf",
+      "id": "u4-busey-6644c073c5b42805cc",
       "title": "CB Bobcat Spirit Day",
       "date": "2027-02-10",
       "schools": [
@@ -24100,7 +24100,7 @@
       "location": "Centennial High School"
     },
     {
-      "id": "u4-stm-a702acda747632b453",
+      "id": "u4-stm-f8bc4d8aeae075c4dd",
       "title": "Gold Bell 2 Ash Wednesday All School Mass",
       "date": "2027-02-10",
       "schools": [
@@ -24128,7 +24128,7 @@
       "sourceUrl": "https://trinity-urbana.org/wp/wp-content/uploads/2026/02/WD-Calendar-of-Events.26-27.pdf"
     },
     {
-      "id": "u4-robeson-bfc7d6e5f14af3a5b5",
+      "id": "u4-robeson-0cf58822b8ce22e0ee",
       "title": "Fire Drill #2",
       "date": "2027-02-10",
       "schools": [
@@ -24157,7 +24157,7 @@
       "location": "Main Library"
     },
     {
-      "id": "u4-howard-eff66b583579a4be42",
+      "id": "u4-howard-77b1ff9b3f4241298b",
       "title": "Thrive in Conference Room",
       "date": "2027-02-10",
       "schools": [
@@ -24201,7 +24201,7 @@
       "location": "FriendShop Bookstore"
     },
     {
-      "id": "u4-jefferson-b027f44b38fdf502f7",
+      "id": "u4-jefferson-5b855249922f3df4c6",
       "title": "Art Club",
       "date": "2027-02-10",
       "schools": [
@@ -24216,7 +24216,7 @@
       "location": "Art Room"
     },
     {
-      "id": "u4-robeson-818990ba7aaf92a607",
+      "id": "u4-robeson-bf19de644ba4db32de",
       "title": "Spanish Club Beginners group",
       "date": "2027-02-10",
       "schools": [
@@ -24303,7 +24303,7 @@
       "end": "18:00"
     },
     {
-      "id": "u4-garden-c95f59072bcdc22ff7",
+      "id": "u4-garden-54407eb3ec2e7a2278",
       "title": "Boys Basketball Practice",
       "date": "2027-02-10",
       "schools": [
@@ -24333,7 +24333,7 @@
       "location": "Away - EDISON MIDDLE SCHOOL"
     },
     {
-      "id": "u4-franklin-3b2793f029a69170ea",
+      "id": "u4-franklin-4bb93683a09bdb5cfc",
       "title": "Knights VB-MS Girls @ Edison Middle School (Game)",
       "date": "2027-02-10",
       "schools": [
@@ -24362,7 +24362,7 @@
       "sourceUrl": "https://schools.snap.app/Urbana/event/28628"
     },
     {
-      "id": "u4-central-8748701ad39a47c105",
+      "id": "u4-central-948b5bd48f3c04569a",
       "title": "Basketball B F Vs Danville",
       "date": "2027-02-10",
       "schools": [
@@ -24377,7 +24377,7 @@
       "location": "Danville"
     },
     {
-      "id": "u4-central-5c850c615bbd7ad4d9",
+      "id": "u4-central-2bbfbe9354b838beeb",
       "title": "Basketball G F Vs Danville",
       "date": "2027-02-10",
       "schools": [
@@ -24392,7 +24392,7 @@
       "location": "Danville"
     },
     {
-      "id": "u4-robeson-926d6526ba9b2ea06e",
+      "id": "u4-robeson-c39d30131cd3847ae5",
       "title": "Girl Scouts",
       "date": "2027-02-10",
       "schools": [
@@ -24420,7 +24420,7 @@
       "location": "Franklin STEAM Academy"
     },
     {
-      "id": "u4-stm-fb7797fd5edd79eaf0",
+      "id": "u4-stm-79cefc714144cc431c",
       "title": "Green Bell 1",
       "date": "2027-02-11",
       "schools": [
@@ -24597,7 +24597,7 @@
       "end": "18:00"
     },
     {
-      "id": "u4-central-2ea4f8ca38c4b675de",
+      "id": "u4-central-e59c6a474e3c16bc00",
       "title": "Basketball B F Vs Mt. Zion",
       "date": "2027-02-11",
       "schools": [
@@ -24627,7 +24627,7 @@
       "location": "HOME - Franklin Steam Academy"
     },
     {
-      "id": "u4-garden-0c699e584797178d06",
+      "id": "u4-garden-5626b64c60746d046a",
       "title": "Boys Basketball Practice",
       "date": "2027-02-11",
       "schools": [
@@ -24672,7 +24672,7 @@
       "location": "Garden Hills Academy"
     },
     {
-      "id": "u4-ipa-b278f7fc2da6a8e78f",
+      "id": "u4-ipa-1f2fcbdcb6b1768e87",
       "title": "VB vs. Garden Hills (away) (8th Grade Only)",
       "date": "2027-02-11",
       "schools": [
@@ -24800,7 +24800,7 @@
       "allDay": true
     },
     {
-      "id": "u4-stm-4de5057d262a1d8745",
+      "id": "u4-stm-b52bfe4bc73600b737",
       "title": "Gold Bell 1",
       "date": "2027-02-12",
       "schools": [
@@ -24857,7 +24857,7 @@
       "allDay": true
     },
     {
-      "id": "u4-busey-3742a6b6a931f1ec12",
+      "id": "u4-busey-4ed32bedf965e96efd",
       "title": "University/College Color or Shirt Day",
       "date": "2027-02-12",
       "schools": [
@@ -24969,7 +24969,7 @@
       "start": "13:25"
     },
     {
-      "id": "u4-howard-f0e6ca542ce550860e",
+      "id": "u4-howard-7a05c092c60beb69b2",
       "title": "2nd Grade Hopes and Dreams Calls",
       "date": "2027-02-12",
       "schools": [
@@ -25055,7 +25055,7 @@
       "end": "18:00"
     },
     {
-      "id": "u4-garden-473798159236c0cd77",
+      "id": "u4-garden-3a80cdb151be6053f1",
       "title": "Boys Basketball Practice",
       "date": "2027-02-12",
       "schools": [
@@ -25128,7 +25128,7 @@
       "location": "Main Library"
     },
     {
-      "id": "u4-central-cd8769ae9ff5b5ec22",
+      "id": "u4-central-fa85f78abb72055fa1",
       "title": "Track & Field B V Vs U-high",
       "date": "2027-02-12",
       "schools": [
@@ -25247,7 +25247,7 @@
       "allDay": true
     },
     {
-      "id": "u4-central-650812f6c1caf80825",
+      "id": "u4-central-4d047ad373534393ad",
       "title": "Basketball B F Vs Boys Fresh Basketball Tourney",
       "date": "2027-02-13",
       "schools": [
@@ -25395,7 +25395,7 @@
       "end": "11:30"
     },
     {
-      "id": "u4-jefferson-85dc859758f23bb76b",
+      "id": "u4-jefferson-a454dff2ac6045f1c6",
       "title": "MathCounts Regional Competition",
       "date": "2027-02-13",
       "schools": [
@@ -25517,7 +25517,7 @@
       "location": "The Urbana Free Library"
     },
     {
-      "id": "u4-central-9ed481b3117def2ef3",
+      "id": "u4-central-4c6f57516685776338",
       "title": "Basketball B S Vs Normal U-high",
       "date": "2027-02-13",
       "schools": [
@@ -25532,7 +25532,7 @@
       "location": "Normal U-high"
     },
     {
-      "id": "u4-central-d8c870d23bb09f0c91",
+      "id": "u4-central-392dd084c0d62af79b",
       "title": "Basketball B V Vs Normal U-high",
       "date": "2027-02-13",
       "schools": [
@@ -25615,7 +25615,7 @@
       "allDay": true
     },
     {
-      "id": "u4-bottenfield-bd7a5497e8b834d7d9",
+      "id": "u4-bottenfield-89a70efd1cff4fb31b",
       "title": "No School- President's Day",
       "date": "2027-02-15",
       "schools": [
@@ -25628,7 +25628,7 @@
       "allDay": true
     },
     {
-      "id": "u4-franklin-125200dc9fbc096c51",
+      "id": "u4-franklin-fea2105f1e192e9421",
       "title": "No School- Presidents' Day",
       "date": "2027-02-15",
       "schools": [
@@ -25641,7 +25641,7 @@
       "allDay": true
     },
     {
-      "id": "u4-cecc-78153fb723776c2446",
+      "id": "u4-cecc-2331ec2511e2b5bf7d",
       "title": "No School: President's Day",
       "date": "2027-02-15",
       "schools": [
@@ -25654,7 +25654,7 @@
       "allDay": true
     },
     {
-      "id": "u4-district-5e0ff2efd8772d8fda",
+      "id": "u4-district-bfcc3c8a53877a3593",
       "title": "President's Day",
       "date": "2027-02-15",
       "schools": [
@@ -25684,7 +25684,7 @@
       "allDay": true
     },
     {
-      "id": "u4-robeson-11341582614cecb0b9",
+      "id": "u4-robeson-ad14346a9e1f7131eb",
       "title": "President's Day (No School)",
       "date": "2027-02-15",
       "schools": [
@@ -25697,7 +25697,7 @@
       "allDay": true
     },
     {
-      "id": "u4-barkstall-834e0a2c7f9338cbef",
+      "id": "u4-barkstall-223cf2dd5d89560f1d",
       "title": "President's Day - NO SCHOOL",
       "date": "2027-02-15",
       "schools": [
@@ -25710,7 +25710,7 @@
       "allDay": true
     },
     {
-      "id": "u4-garden-01ac0f306dd7deb27c",
+      "id": "u4-garden-9a3dbcee3000685409",
       "title": "President's Day - No School",
       "date": "2027-02-15",
       "schools": [
@@ -25723,7 +25723,7 @@
       "allDay": true
     },
     {
-      "id": "u4-stm-0fee97d72cfa29794f",
+      "id": "u4-stm-be4bc9e11024936768",
       "title": "President's Day - No School",
       "date": "2027-02-15",
       "schools": [
@@ -25736,7 +25736,7 @@
       "allDay": true
     },
     {
-      "id": "u4-howard-88f5234bfdd9a81d8a",
+      "id": "u4-howard-4f87e6e2cf79e32220",
       "title": "President's Day- No Student Attendance",
       "date": "2027-02-15",
       "schools": [
@@ -25775,7 +25775,7 @@
       "allDay": true
     },
     {
-      "id": "u4-westview-d26f9a1319c7d140e8",
+      "id": "u4-westview-2f4c58a269dec8ca64",
       "title": "Presidents’ Day - No School",
       "date": "2027-02-15",
       "schools": [
@@ -25864,7 +25864,7 @@
       "allDay": true
     },
     {
-      "id": "u4-jefferson-a2dcdae8dc4a7e9166",
+      "id": "u4-jefferson-af3fef8bb0cfb6031b",
       "title": "SchooLinks (Math)",
       "date": "2027-02-15",
       "schools": [
@@ -25879,7 +25879,7 @@
       "weekdaysOnly": false
     },
     {
-      "id": "u4-kenwood-7c5e21c49802a29991",
+      "id": "u4-kenwood-064097d8ab66604172",
       "title": "PRESIDENTS DAY/Unit 4 Closed",
       "date": "2027-02-15",
       "schools": [
@@ -25954,7 +25954,7 @@
       "location": "Douglass Branch Library"
     },
     {
-      "id": "u4-central-4e43699b3604ffa22e",
+      "id": "u4-central-674e344168e1defbc6",
       "title": "Basketball B F Vs Mahomet - Cancelled",
       "date": "2027-02-15",
       "schools": [
@@ -25969,7 +25969,7 @@
       "location": "Combes Gym"
     },
     {
-      "id": "u4-garden-9de130622f302edba6",
+      "id": "u4-garden-992c2087ad4ee5a471",
       "title": "Boys Basketball Practice",
       "date": "2027-02-15",
       "schools": [
@@ -26024,7 +26024,7 @@
       "allDay": true
     },
     {
-      "id": "u4-stm-9780ee57d47d09688f",
+      "id": "u4-stm-0347158188f59fe9de",
       "title": "Green Bell 3 Late Start",
       "date": "2027-02-16",
       "schools": [
@@ -26097,7 +26097,7 @@
       "location": "Senior Alcove"
     },
     {
-      "id": "u4-howard-bd3d6bbdc1ed82a0ee",
+      "id": "u4-howard-56d1d703f5e165ab77",
       "title": "3rd grade Hopes and Dreams Calls",
       "date": "2027-02-16",
       "schools": [
@@ -26111,7 +26111,7 @@
       "end": "12:15"
     },
     {
-      "id": "u4-robeson-5a7d6c394d5b8e2bd7",
+      "id": "u4-robeson-42bf1fff45dfec155a",
       "title": "Experienced Chess Club",
       "date": "2027-02-16",
       "schools": [
@@ -26125,7 +26125,7 @@
       "end": "15:30"
     },
     {
-      "id": "u4-robeson-095b51c4987cda5afd",
+      "id": "u4-robeson-b5d299a7d87a34e620",
       "title": "Spanish Club Intermediate group",
       "date": "2027-02-16",
       "schools": [
@@ -26228,7 +26228,7 @@
       "end": "18:00"
     },
     {
-      "id": "u4-franklin-0f889e0dbd94b49f27",
+      "id": "u4-franklin-5a6711a21c3b4de1c2",
       "title": "Knights VB-MS Girls - VS Jefferson Middle School (Game)",
       "date": "2027-02-16",
       "schools": [
@@ -26243,7 +26243,7 @@
       "location": "HOME - Franklin Steam Academy"
     },
     {
-      "id": "u4-jefferson-6aa71582c6620343ef",
+      "id": "u4-jefferson-c0925461b6920203a6",
       "title": "VOLLEYBALL @ Franklin",
       "date": "2027-02-16",
       "schools": [
@@ -26257,7 +26257,7 @@
       "end": "17:30"
     },
     {
-      "id": "u4-ipa-91ec5d7dae956a2800",
+      "id": "u4-ipa-5ac649efd93eaff3a6",
       "title": "VB vs. Next Generation (Away)",
       "date": "2027-02-16",
       "schools": [
@@ -26285,7 +26285,7 @@
       "end": "18:00"
     },
     {
-      "id": "u4-garden-8d0718e4b6b4fd0585",
+      "id": "u4-garden-1d1e1300d1f225952c",
       "title": "Boys Basketball Practice",
       "date": "2027-02-16",
       "schools": [
@@ -26315,7 +26315,7 @@
       "location": "HOME - Franklin Steam Academy"
     },
     {
-      "id": "u4-robeson-0fe81322e978b56cd5",
+      "id": "u4-robeson-2f849fc35d639dd937",
       "title": "PTA Meeting * in cafeteria",
       "date": "2027-02-16",
       "schools": [
@@ -26357,7 +26357,7 @@
       "allDay": true
     },
     {
-      "id": "u4-central-1e78dff747efeeb6bd",
+      "id": "u4-central-85bc3a98d14477d5be",
       "title": "Basketball B F Vs Boys Fresh Basketball Tourney",
       "date": "2027-02-17",
       "schools": [
@@ -26371,7 +26371,7 @@
       "location": "Combes Gym,north Gym"
     },
     {
-      "id": "u4-busey-5c0240074eb62b8c3a",
+      "id": "u4-busey-23cc8050a6e9bd8780",
       "title": "CB Bobcat Spirit Day",
       "date": "2027-02-17",
       "schools": [
@@ -26384,7 +26384,7 @@
       "allDay": true
     },
     {
-      "id": "u4-stm-ea014669c2fd8d1e8a",
+      "id": "u4-stm-4cfc202d0b1ea1f4bb",
       "title": "Gold Bell 1",
       "date": "2027-02-17",
       "schools": [
@@ -26397,7 +26397,7 @@
       "allDay": true
     },
     {
-      "id": "u4-garden-c74fc0db6a9a6d10e2",
+      "id": "u4-garden-e9c9ac125319ced207",
       "title": "IEP",
       "date": "2027-02-17",
       "schools": [
@@ -26440,7 +26440,7 @@
       "location": "Main Library"
     },
     {
-      "id": "u4-howard-7781e432254cb546f8",
+      "id": "u4-howard-c12176d364695b95f2",
       "title": "Thrive in Conference Room",
       "date": "2027-02-17",
       "schools": [
@@ -26484,7 +26484,7 @@
       "location": "FriendShop Bookstore"
     },
     {
-      "id": "u4-jefferson-b8fb1998498e4d789d",
+      "id": "u4-jefferson-1731f175648baed5ee",
       "title": "D & D Club",
       "date": "2027-02-17",
       "schools": [
@@ -26499,7 +26499,7 @@
       "location": "Library"
     },
     {
-      "id": "u4-robeson-ce4caf535fb9c86af5",
+      "id": "u4-robeson-408cef353027cb9602",
       "title": "Spanish Club Beginners group",
       "date": "2027-02-17",
       "schools": [
@@ -26616,7 +26616,7 @@
       "location": "Jefferson Middle School"
     },
     {
-      "id": "u4-garden-85e2c1d337ab8bbbf3",
+      "id": "u4-garden-39cf8766a522f7d7c4",
       "title": "Boys Basketball Practice",
       "date": "2027-02-17",
       "schools": [
@@ -26686,7 +26686,7 @@
       "allDay": true
     },
     {
-      "id": "u4-stm-da45eb234cd5f18703",
+      "id": "u4-stm-93ddb7367a36117f59",
       "title": "Green Bell 1",
       "date": "2027-02-18",
       "schools": [
@@ -26924,7 +26924,7 @@
       "location": "HOME - Franklin Steam Academy"
     },
     {
-      "id": "u4-franklin-964f5f43b0b0800c05",
+      "id": "u4-franklin-2132cb93a3f01ca811",
       "title": "Knights VB-MS Girls - VS Urbana Middle School (Game)",
       "date": "2027-02-18",
       "schools": [
@@ -26969,7 +26969,7 @@
       "location": "Edison Middle School"
     },
     {
-      "id": "u4-jefferson-3df39e6d154810998f",
+      "id": "u4-jefferson-ce60b4ea17007aa953",
       "title": "VOLLEYBALL @ Edison",
       "date": "2027-02-18",
       "schools": [
@@ -26983,7 +26983,7 @@
       "end": "17:30"
     },
     {
-      "id": "u4-garden-cb8546bad08529faba",
+      "id": "u4-garden-b6656dcd8e69c4a6bb",
       "title": "Boys Basketball Practice",
       "date": "2027-02-18",
       "schools": [
@@ -27114,7 +27114,7 @@
       "allDay": true
     },
     {
-      "id": "u4-stm-d4259621235a49b873",
+      "id": "u4-stm-150bd63fc9de6faa47",
       "title": "Gold Bell 2 All School Adoration",
       "date": "2027-02-19",
       "schools": [
@@ -27127,7 +27127,7 @@
       "allDay": true
     },
     {
-      "id": "u4-busey-63439e56f1faafbfc5",
+      "id": "u4-busey-679587d92ea54659ee",
       "title": "University/College Color or Shirt Day",
       "date": "2027-02-19",
       "schools": [
@@ -27170,7 +27170,7 @@
       "location": "Westview Elementary"
     },
     {
-      "id": "u4-kenwood-4e38f6043a4d7be301",
+      "id": "u4-kenwood-f8620e4be955f91ead",
       "title": "Lunar New Year Celebration Assemblies (Markus)",
       "date": "2027-02-19",
       "schools": [
@@ -27185,7 +27185,7 @@
       "location": "Gym"
     },
     {
-      "id": "u4-kenwood-37e49b0bb3e89db3a5",
+      "id": "u4-kenwood-b3b61e4fca48154a91",
       "title": "Lunar New Year Dragon Parade (Markus)",
       "date": "2027-02-19",
       "schools": [
@@ -27229,7 +27229,7 @@
       "location": "FriendShop Bookstore"
     },
     {
-      "id": "u4-westview-2de648d6786e009d32",
+      "id": "u4-westview-a0b59d65c0191cea71",
       "title": "Lunar New Year Parade",
       "date": "2027-02-19",
       "schools": [
@@ -27243,7 +27243,7 @@
       "end": "14:30"
     },
     {
-      "id": "u4-howard-92e28d9dadcb138c3a",
+      "id": "u4-howard-418f1a356180c2d669",
       "title": "2nd Grade Hopes and Dreams Calls",
       "date": "2027-02-19",
       "schools": [
@@ -27319,7 +27319,7 @@
       "registrationStatus": "open"
     },
     {
-      "id": "u4-central-6502b7df849659c9d1",
+      "id": "u4-central-3c63709e34e80c3288",
       "title": "Basketball B S Vs Lincoln",
       "date": "2027-02-19",
       "schools": [
@@ -27334,7 +27334,7 @@
       "location": "Combes Gym"
     },
     {
-      "id": "u4-garden-7e4c3ab158b2564005",
+      "id": "u4-garden-5d78b276554dcd0a87",
       "title": "Boys Basketball Practice",
       "date": "2027-02-19",
       "schools": [
@@ -27408,7 +27408,7 @@
       "location": "Main Library"
     },
     {
-      "id": "u4-central-92fd3c5970bcabf719",
+      "id": "u4-central-50556436828abb253e",
       "title": "Basketball B V Vs Lincoln",
       "date": "2027-02-19",
       "schools": [
@@ -27451,7 +27451,7 @@
       "allDay": true
     },
     {
-      "id": "u4-stm-40cc6cadc8fa783646",
+      "id": "u4-stm-9abce482e550279769",
       "title": "STM Gala",
       "date": "2027-02-20",
       "schools": [
@@ -27464,7 +27464,7 @@
       "allDay": true
     },
     {
-      "id": "u4-central-0ebff0f1108afdf920",
+      "id": "u4-central-2e324278fe399e22d2",
       "title": "Swimming And Diving B V Vs Sectionals",
       "date": "2027-02-20",
       "schools": [
@@ -27550,7 +27550,7 @@
       "sourceUrl": "https://schools.snap.app/Urbana/event/28153"
     },
     {
-      "id": "u4-central-ba960abded76bdc694",
+      "id": "u4-central-d3e4601cb82965d92c",
       "title": "Track & Field G V Vs Clinton Early Bird Invite",
       "date": "2027-02-20",
       "schools": [
@@ -27565,7 +27565,7 @@
       "location": "Clinton Early Bird Invite"
     },
     {
-      "id": "u4-central-d5da1f169f4dc572c7",
+      "id": "u4-central-659180601b6be7a1b6",
       "title": "Track & Field B V Vs Plainfield South",
       "date": "2027-02-20",
       "schools": [
